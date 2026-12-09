@@ -23,8 +23,8 @@ export function ContactForm() {
           message: String(body.get("message") ?? ""),
         }),
       });
-      const data = (await res.json().catch(() => ({}))) as { stored?: boolean; error?: string };
-      if (res.ok && data.stored) {
+      const data = (await res.json().catch(() => ({}))) as { stored?: boolean; ok?: boolean; error?: string };
+      if (res.ok && (data.stored || data.ok)) {
         setState("sent");
         setStatus("Your message is stored — we reply by email, usually within two working days.");
         form.reset();
@@ -33,7 +33,9 @@ export function ContactForm() {
         setStatus(
           data.error === "invalid_email"
             ? "That email address does not look right — check it and send again."
-            : "The message could not be stored. Try again in a moment."
+            : data.error === "rate_limited"
+              ? "Too many messages from here this hour — please try again later."
+              : "The message could not be stored. Try again in a moment."
         );
       }
     } catch {

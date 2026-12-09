@@ -410,30 +410,12 @@ textarea.text-input { resize: vertical; min-height: 110px; }
 }
 .nb-file-input:hover { border-color: #201600; }
 
-/* Phone first-screen compression: tool + submit inside 844px */
-@media (max-width: 640px) {
-  .ss-header { padding-top: 6px; padding-bottom: 6px; }
-  .nb-hero { margin-top: 4px; margin-bottom: 8px; }
-  .nb-hero-title { font-size: 1.5rem; line-height: 1.1; margin: 0 0 5px; }
-  .nb-hero-lede { font-size: 0.9rem; line-height: 1.3; margin: 0 0 8px; }
-  .nb-tool-wrap { padding: 10px; margin-top: 0; }
-  .nb-tool-form { gap: 8px; }
-  .nb-prompt { min-height: 54px; padding: 8px 10px; }
-  .nb-file-input { padding: 5px 8px; }
-  .nb-file-input::file-selector-button { padding: 6px 10px; margin-inline-end: 8px; }
-  .nb-mode { padding: 6px 10px; font-size: 0.85rem; }
-  .nb-modes { gap: 6px; }
-  .nb-submit, .nb-primary { padding-top: 11px; padding-bottom: 11px; }
-  .nb-hint { margin-top: 6px; font-size: 0.78rem; }
-}
+
 
 /* ============================================================
    Nano Banana page styles (nb-*) — 果皮黄·墨字工坊
    Ground #ffd43b · ink #201600 · peel-panel surfaces
    ============================================================ */
-
-/* ---- shell ---- */
-.nb-page { min-height: 100vh; display: flex; flex-direction: column; }
 .nb-container {
   width: 100%;
   max-width: 1080px;
@@ -641,8 +623,30 @@ textarea.text-input { resize: vertical; min-height: 110px; }
 
 /* ---- phone ---- */
 @media (max-width: 640px) {
+  /* First-screen compression: tool + submit inside 844px */
+  .ss-header { padding-top: 6px; padding-bottom: 6px; }
+  .nb-hero { margin-top: 4px; margin-bottom: 8px; padding-block: 2px 6px; }
+  .nb-hero-title { font-size: 1.5rem; line-height: 1.1; margin: 0 0 5px; }
+  .nb-hero-lede { font-size: 0.9rem; line-height: 1.3; margin: 0 0 8px; }
+  .nb-tool-wrap { padding: 10px; margin-top: 0; }
+  .nb-tool-form { gap: 8px; }
+  .nb-prompt { min-height: 54px; padding: 8px 10px; }
+  .nb-file-input { padding: 5px 8px; }
+  .nb-file-input::file-selector-button { padding: 6px 10px; margin-inline-end: 8px; }
+  .nb-mode { padding: 6px 10px; font-size: 0.85rem; }
+  .nb-modes { gap: 6px; }
+  .nb-submit, .nb-primary { padding-top: 11px; padding-bottom: 11px; }
+  .nb-hint { margin-top: 6px; font-size: 0.78rem; }
   .nb-cards, .nb-plans, .nb-packs { grid-template-columns: 1fr; }
   .nb-primary { width: 100%; align-self: stretch; }
-  .nb-hero-title { font-size: 1.9rem; }
   .nb-doc { padding-block: var(--space-3) var(--space-5); }
+  /* Phone first screen: tool first, the long lede reflows below the tool
+     (still rendered, just after it) so the submit stays inside 844px. */
+  .nb-hero { display: flex; flex-direction: column; }
+  .nb-hero-title { order: 1; font-size: 1.5rem; line-height: 1.12; margin: 0 0 6px; }
+  .nb-tool-wrap { order: 2; }
+  .nb-hero-lede { order: 3; font-size: 0.88rem; line-height: 1.35; margin-top: 10px; }
+  .nb-prompt { height: 60px; min-height: 60px; }
+  .nb-submit, .nb-primary { min-height: 46px; }
+  .ss-header { padding-top: 3px; padding-bottom: 3px; }
 }

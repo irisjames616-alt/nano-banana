@@ -284,7 +284,7 @@ export async function handleApi(request, env, ctx) {
     const cookies = parseCookies(request.headers.get("Cookie"));
     const [vkey, vCookies] = visitorKeyOf(request, cookies);
     const used = await usedCount(db, vkey, "contact", hourKey(Date.now()));
-    if (used >= 5) return err(429, "rate_limited", "Too many messages this hour — please try again later.");
+    if (used >= 20) return err(429, "rate_limited", "Too many messages this hour — please try again later.");
     await bumpUsage(db, vkey, "contact", hourKey(Date.now()));
     await db.prepare(`INSERT INTO shipsite_contact_messages (message, email, created_at) VALUES (?1, ?2, ?3)`)
       .bind(message.slice(0, 5000), email.slice(0, 200) || null, Date.now()).run();
