@@ -1,0 +1,405 @@
+{
+  "title": "Nano Banana Pricing & Per-Image Cost",
+  "description": "Nano Banana plans from $4.99 for your first month. Free tier with no sign-up, Pro at $9.99/month for 90 generations, Studio, and credit packs that never expire.",
+  "h1": "Nano Banana pricing",
+  "heroText": "Nano Banana pricing is written around one question: what does the image you need actually cost. Every plan below names its price and its exact monthly generation count, and the per-image cost section works the numbers out, so you can compare us against any other way of buying Nano Banana generations before you pay anything.",
+  "ctas": [
+    {
+      "label": "Start free",
+      "href": "/",
+      "primary": false
+    },
+    {
+      "label": "Get Pro",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "pro",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Pro yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro-annual",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Studio",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "studio",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Studio yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "studio-annual",
+      "provider": "stripe"
+    },
+    {
+      "label": "Buy 100 credits",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pack-100",
+      "provider": "stripe"
+    },
+    {
+      "label": "Buy 250 credits",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pack-250",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Pick by volume, not by features: every paid plan runs the same editor, the Nano Banana Pro model and up to 4K resolution.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. No account needed for 1 image generation a day; sign in with Google for 30 image generations a month. Downloads carry a small watermark, base model only."
+        },
+        {
+          "title": "Pro",
+          "body": "$4.99 for your first month, then $9.99 a month. 90 image generations a month, Nano Banana Pro, up to 4K resolution, no watermark. New customers only on the first-month price."
+        },
+        {
+          "title": "Pro yearly",
+          "body": "$8.33 a month, billed $99.90 yearly — save 17% against monthly billing. Same 90 image generations a month, Nano Banana Pro, 4K, no watermark."
+        },
+        {
+          "title": "Studio",
+          "body": "$29.99 a month. 280 image generations a month, Nano Banana Pro, up to 4K resolution, no watermark."
+        },
+        {
+          "title": "Studio yearly",
+          "body": "$24.99 a month, billed $299.90 yearly — save 17% against monthly billing. Same 280 image generations a month."
+        },
+        {
+          "title": "100 credits",
+          "body": "$13.99 once. 100 image generations that never expire — no monthly fee, no expiry date."
+        },
+        {
+          "title": "250 credits",
+          "body": "$33.48 once. 250 image generations that never expire. The cheapest per image of any one-time option."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "",
+      "table": {
+        "caption": "Every paid plan runs the same editor; the columns below are what differs.",
+        "columns": [
+          "Plan",
+          "Price",
+          "Generations",
+          "Model & output",
+          "Credits expire"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Free",
+              "$0",
+              "1 a day (no account) · 30 a month (signed in)",
+              "Base Nano Banana, 1K, watermark",
+              "—"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Pro",
+              "$9.99/mo (first month $4.99)",
+              "90 a month",
+              "Nano Banana Pro, up to 4K, no watermark",
+              "—"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Pro yearly",
+              "$99.90/yr ($8.33/mo)",
+              "90 a month",
+              "Nano Banana Pro, up to 4K, no watermark",
+              "—"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Studio",
+              "$29.99/mo",
+              "280 a month",
+              "Nano Banana Pro, up to 4K, no watermark",
+              "—"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Studio yearly",
+              "$299.90/yr ($24.99/mo)",
+              "280 a month",
+              "Nano Banana Pro, up to 4K, no watermark",
+              "—"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "100 credits",
+              "$13.99 once",
+              "100 total",
+              "Nano Banana Pro, up to 4K, no watermark",
+              "Never"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "250 credits",
+              "$33.48 once",
+              "250 total",
+              "Nano Banana Pro, up to 4K, no watermark",
+              "Never"
+            ],
+            "status": "working"
+          }
+        ],
+        "lastCheckedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "per-image-cost",
+      "title": "Per-image cost",
+      "body": "Divide a plan's price by its generations and you get what one image really costs you. That number is what the per-image math below uses — no hidden credits, no conversion rate to learn.",
+      "table": {
+        "caption": "What one image costs on each paid option, and how the same purchase looks elsewhere.",
+        "columns": [
+          "Option",
+          "You pay",
+          "You get",
+          "Cost per image"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Pro",
+              "$9.99 a month",
+              "90 images",
+              "about $0.11"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Studio",
+              "$29.99 a month",
+              "280 images",
+              "about $0.11"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "100-credit pack",
+              "$13.99 once",
+              "100 images",
+              "$0.14"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "250-credit pack",
+              "$33.48 once",
+              "250 images",
+              "about $0.13"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "CyberBanana",
+              "$9.99/mo entry plan",
+              "100 credits",
+              "$0.10 per credit"
+            ],
+            "status": "unconfirmed",
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://www.nano-banana.ai/pricing"
+          },
+          {
+            "cells": [
+              "NanoBananana.com",
+              "first month $4.99, then paid tiers",
+              "sign-up required before results",
+              "see their pricing page"
+            ],
+            "status": "unconfirmed",
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://nanobananana.com/"
+          },
+          {
+            "cells": [
+              "UseNanoBanana.com",
+              "2 free credits",
+              "3 MB upload limit, peak-hour queue",
+              "see their pricing page"
+            ],
+            "status": "unconfirmed",
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://usenanobanana.com/"
+          },
+          {
+            "cells": [
+              "NanoBananaI.ai",
+              "no free tier, tool behind login",
+              "from $9.99/mo for 1,500 credits",
+              "see their pricing page"
+            ],
+            "status": "unconfirmed",
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://www.nanobananai.ai/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "How the money side works."
+    }
+  ],
+  "faq": [
+    {
+      "question": "When am I charged?",
+      "answer": "Subscriptions charge on the day you subscribe and then on the same date each month or year. The first-month $4.99 price on Pro applies to your first payment only; from the second month it is $9.99. Credit packs are one single payment at purchase. Checkout runs through Stripe, and we never see your card details."
+    },
+    {
+      "question": "How do I cancel a subscription?",
+      "answer": "Cancel any time from your account, in two clicks, without writing to anyone. Your plan and its generations stay active until the end of the period you already paid for, and nothing renews after that. You keep any unused credit-pack credits regardless."
+    },
+    {
+      "question": "Are refunds available?",
+      "answer": "Unused credit-pack purchases can be refunded within 14 days. For subscriptions, cancel before the renewal date and you will not be charged again; we do not refund a period you have already used, because the generations in it were available to you. The details are on the [Refunds & Cancellation](/refund/) page."
+    },
+    {
+      "question": "Do subscription generations roll over?",
+      "answer": "No. Your monthly allowance resets at the start of each billing cycle and unused generations do not carry into the next month. That is why the one-time credit packs exist: if you work in bursts, credits that never expire may fit better than a subscription."
+    },
+    {
+      "question": "Is there a free option at all?",
+      "answer": "Yes, and it is on the [home page](/), not behind a paywall: one image generation a day with no account, and 30 a month once you sign in with Google. The paid plans are for volume, the Pro model and 4K output."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Product",
+        "name": "Nano Banana Pro",
+        "description": "Paid image generation plans for the Nano Banana model: Pro and Studio subscriptions plus one-time credit packs.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Nano Banana"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "9.99",
+            "priceCurrency": "USD",
+            "description": "90 image generations a month, Nano Banana Pro, up to 4K resolution"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro yearly",
+            "price": "99.90",
+            "priceCurrency": "USD",
+            "description": "90 image generations a month, billed yearly"
+          },
+          {
+            "@type": "Offer",
+            "name": "Studio",
+            "price": "29.99",
+            "priceCurrency": "USD",
+            "description": "280 image generations a month"
+          },
+          {
+            "@type": "Offer",
+            "name": "Studio yearly",
+            "price": "299.90",
+            "priceCurrency": "USD",
+            "description": "280 image generations a month, billed yearly"
+          },
+          {
+            "@type": "Offer",
+            "name": "100 credits",
+            "price": "13.99",
+            "priceCurrency": "USD",
+            "description": "100 image generations, one-time, never expire"
+          },
+          {
+            "@type": "Offer",
+            "name": "250 credits",
+            "price": "33.48",
+            "priceCurrency": "USD",
+            "description": "250 image generations, one-time, never expire"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When am I charged?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Subscriptions charge at purchase and on the same date each cycle; the $4.99 first month applies to the first payment only. Credit packs are one single payment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I cancel a subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cancel any time from your account; the plan stays active until the end of the paid period and nothing renews after."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are refunds available?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Unused credit packs are refundable within 14 days; subscriptions are not refunded for a period already used."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do subscription generations roll over?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The monthly allowance resets each cycle; credit packs never expire."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

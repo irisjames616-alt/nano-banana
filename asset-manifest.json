@@ -1,0 +1,20 @@
+{
+  "available": [
+    "/images/slots/home-hero.png",
+    "/images/vision-manifest.json",
+    "/images/entities/free.svg",
+    "/images/entities/pro.svg",
+    "/images/entities/pro-yearly.svg",
+    "/images/entities/studio.svg",
+    "/images/entities/studio-yearly.svg",
+    "/images/entities/100-credits.svg",
+    "/images/entities/250-credits.svg",
+    "/images/entities/100-credit-pack.svg",
+    "/images/entities/250-credit-pack.svg",
+    "/images/entities/cyberbanana.svg",
+    "/images/entities/nanobananana-com.svg",
+    "/images/entities/usenanobanana-com.svg",
+    "/images/entities/nanobananai-ai.svg"
+  ],
+  "missing": []
+}

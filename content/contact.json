@@ -1,0 +1,62 @@
+{
+  "title": "Nano Banana Contact — Message the Site's Owner",
+  "description": "Write to Nano Banana through the message form: a result that looks wrong, a feature or paid-plan question, or a privacy request. Say what to include for a fast answer.",
+  "h1": "Contact Nano Banana",
+  "heroText": "Nano Banana is an independent image-generation site run by its owner, not by Google. The message form below is the way to reach them: every message lands in the site's own inbox and gets read. Tell us what you needed and what happened, and you will hear back personally.",
+  "ctas": [
+    {
+      "label": "See the pricing page",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Each kind of message gets answered faster when it carries the right details. Pick the one that matches and include what is listed.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Include the prompt you used, any reference image, and what you expected instead of what came back. Wrong results are rare, but they happen, and the owner checks them against the model by re-running your exact prompt."
+        },
+        {
+          "title": "A feature or paid-plan question",
+          "body": "Ask about anything the tool or the plans do not make clear: what a paid tier adds, how the free daily generation works, or a feature you wish existed. Feature requests go straight into the owner's own notes."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Ask what data the site keeps about you or ask for it to be deleted. Include the Google account you signed in with so the request can be matched to your records. The privacy policy explains what is collected first."
+        }
+      ]
+    },
+    {
+      "id": "not-covered",
+      "title": "What this site cannot help with",
+      "body": "A few things landing here are outside what the owner can do, and it is fairer to say so before you write.",
+      "items": [
+        {
+          "title": "Disputes about Google's own products",
+          "body": "This site is independent and has no affiliation with Google. Questions about Gemini, Google AI Studio or your Google account belong with Google's own support."
+        },
+        {
+          "title": "Rights disputes over images",
+          "body": "The owner cannot judge who owns a picture. If you believe a generated image infringes your rights, describe the facts in a message and the image will be removed while it is looked at, but the site cannot rule on ownership."
+        },
+        {
+          "title": "Refunds raised outside the policy",
+          "body": "Billing questions are welcome, but refunds follow the refunds and cancellation policy. Reading it first usually answers the question faster than a message would."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact Nano Banana",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Nano Banana"
+    }
+  }
+}

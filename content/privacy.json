@@ -1,0 +1,56 @@
+{
+  "title": "Nano Banana Privacy Policy",
+  "description": "What Nano Banana collects when you generate an image, sign in, pay, or use the contact form, how that data is used, and who processes it.",
+  "h1": "Nano Banana Privacy Policy",
+  "heroText": "This policy explains what Nano Banana collects and why. In short: your prompt and any reference image are sent to the site's server to produce your image, sign-in uses your Google account, payments run through Stripe, and nothing is sold or used for advertising.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-is-collected",
+      "title": "What is collected",
+      "body": "Four kinds of data, each tied to something you actually do on the site.",
+      "items": [
+        {
+          "title": "Prompts and reference images",
+          "body": "Every image generation sends your prompt, and your reference image if you add one, to the site's server. That is how the image gets made; the model runs server-side, not in your browser."
+        },
+        {
+          "title": "Google account details",
+          "body": "If you sign in with Google to get the larger free monthly allowance, the site receives your name and email address from Google. It is used to recognise your account and nothing else."
+        },
+        {
+          "title": "Payment data",
+          "body": "Paid plans are processed by Stripe. Card details go to Stripe, never to the site's own records; the site sees only your plan and payment status."
+        },
+        {
+          "title": "Contact-form messages",
+          "body": "A message through the contact form keeps what you wrote, including any email address you give for the reply."
+        }
+      ]
+    },
+    {
+      "id": "how-it-is-used",
+      "title": "How the data is used",
+      "body": "Your prompt and reference image are used to produce and return your image. Account details are used to apply your allowance and your plan. Contact messages are used to answer you. The site does not sell data, build advertising profiles, or use your prompts to advertise to you."
+    },
+    {
+      "id": "third-parties",
+      "title": "Third parties involved",
+      "body": "Two processors are part of the service: Google, which provides sign-in and the image model, and Stripe, which handles payments. Each processes data under its own terms and privacy policy. Anything you do on this site is also subject to Google's generative AI terms, which the terms of service link to."
+    },
+    {
+      "id": "your-choices",
+      "title": "Your choices",
+      "body": "You can use the tool without signing in at all, and delete generated images from your own device whenever you like. To ask what is kept about your account or to have it deleted, write through the contact form and include the Google account you signed in with. The terms of service cover the rules of use; this page covers only data."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Nano Banana Privacy Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Nano Banana"
+    }
+  }
+}
