@@ -301,8 +301,7 @@ export function ImageEditorTool({ s, pricingHref }: { s: ImageEditorStrings; pri
           </div>
         </fieldset>
 
-        {mode === "generate" ? (
-          <div className="nb-field">
+        <div className={mode === "generate" ? "nb-field" : "nb-field nb-mode-hidden"}>
             <label className="nb-label" htmlFor="nb-prompt">{s.promptLabel}</label>
             <textarea
               id="nb-prompt"
@@ -345,8 +344,7 @@ export function ImageEditorTool({ s, pricingHref }: { s: ImageEditorStrings; pri
               <p className="nb-hint">{reference ? reference.name : s.referenceHint}</p>
             </div>
           </div>
-        ) : (
-          <div className="nb-field">
+        <div className={mode === "edit" ? "nb-field" : "nb-field nb-mode-hidden"}>
             <div
               className={"nb-drop" + (dragOver ? " is-over" : "")}
               onDragOver={(e) => { e.preventDefault(); setDragOver(true); }}
@@ -396,7 +394,6 @@ export function ImageEditorTool({ s, pricingHref }: { s: ImageEditorStrings; pri
               <span data-shipsite-example-credit>{s.exampleCredit}</span>
             </p>
           </div>
-        )}
 
         <div className="capability-actions">
           <button
