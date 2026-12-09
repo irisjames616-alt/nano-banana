@@ -53,6 +53,10 @@ export type ImageEditorStrings = {
   sourcePreview: string;
   resultAlt: string;
   storageKey: string;
+  tryExample: string;
+  examplePrompt: string;
+  exampleInstruction: string;
+  exampleCredit: string;
 };
 
 type Mode = "generate" | "edit";
@@ -311,6 +315,12 @@ export function ImageEditorTool({ s, pricingHref }: { s: ImageEditorStrings; pri
               onChange={(e) => setPrompt(e.target.value)}
               disabled={busy}
             />
+            <p className="nb-hint nb-example">
+              <button type="button" className="nb-textlink" data-shipsite-example onClick={() => setPrompt(s.examplePrompt)}>
+                {s.tryExample}
+              </button>
+              <span data-shipsite-example-credit>{s.exampleCredit}</span>
+            </p>
             <div
               className={"nb-drop" + (dragOver ? " is-over" : "")}
               onDragOver={(e) => { e.preventDefault(); setDragOver(true); }}
@@ -379,6 +389,12 @@ export function ImageEditorTool({ s, pricingHref }: { s: ImageEditorStrings; pri
               onChange={(e) => setInstruction(e.target.value)}
               disabled={busy}
             />
+            <p className="nb-hint nb-example">
+              <button type="button" className="nb-textlink" data-shipsite-example onClick={() => setInstruction(s.exampleInstruction)}>
+                {s.tryExample}
+              </button>
+              <span data-shipsite-example-credit>{s.exampleCredit}</span>
+            </p>
           </div>
         )}
 

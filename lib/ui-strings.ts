@@ -96,6 +96,11 @@ const imageEditor = {
   sourcePreview: "Your original image",
   resultAlt: "Generated image",
   storageKey: "nano-banana:last-prompt",
+  tryExample: "Try an example",
+  examplePrompt:
+    "A red bicycle leaning against a sunlit yellow wall, late-afternoon light, warm film grain, shallow depth of field",
+  exampleInstruction: "Turn the sky into a golden sunset and add soft warm light on the whole scene",
+  exampleCredit: "Example prompt written for this site — use it freely (CC0)",
 };
 
 /** The image editor's strings for one language (primary fills any gap). */
