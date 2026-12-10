@@ -10,6 +10,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { ChangeEvent, FormEvent } from "react";
 import { formatMessage } from "@/lib/ui-strings";
+import { track } from "@/lib/events";
 
 /** Every word the tool writes for a visitor; the page passes them from lib/ui-strings.ts. */
 export type ImageEditorStrings = {
@@ -175,6 +176,7 @@ export function ImageEditorTool({ s, pricingHref }: { s: ImageEditorStrings; pri
     }
 
     setPhase("working");
+    track("task_start", { mode, prompt_length: (mode === "generate" ? prompt : instruction).trim().length, has_reference: mode === "generate" ? Boolean(reference) : Boolean(editImage) });
     setAllowance(null);
     try {
       let response: Response;
@@ -201,6 +203,7 @@ export function ImageEditorTool({ s, pricingHref }: { s: ImageEditorStrings; pri
         setResult({ url: data.image_url, watermarked: data.watermarked ?? null, kind: mode });
         setError(null);
         setPhase("success");
+        track("task_complete", { mode });
         window.setTimeout(() => resultRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" }), POLL_MS);
         return;
       }
@@ -247,6 +250,7 @@ export function ImageEditorTool({ s, pricingHref }: { s: ImageEditorStrings; pri
   };
 
   const downloadResult = async (res: Result) => {
+    track("export", { kind: res.kind });
     try {
       const resp = await fetch(res.url);
       const blob = await resp.blob();
