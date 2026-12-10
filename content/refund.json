@@ -1,0 +1,44 @@
+{
+  "title": "Nano Banana Refunds & Cancellation",
+  "description": "How to cancel a Nano Banana plan, what happens to unused credits, and what to do if a charge looks wrong. Free credits are never refundable because nothing was paid.",
+  "h1": "Nano Banana Refunds & Cancellation",
+  "heroText": "You can cancel any Nano Banana plan at any time, and cancelling stops the next renewal. This page explains what cancelling changes, what happens to credits you have already bought, and where to turn if a charge does not look right.",
+  "ctas": [
+    {
+      "label": "See plans and prices",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "cancelling",
+      "title": "Cancelling a subscription",
+      "body": "Cancel whenever you like from your account's billing area. Cancellation takes effect at the end of the period you have already paid for: you keep your monthly allowance until then, and nothing renews after. Cancelling does not delete your account or your past images."
+    },
+    {
+      "id": "credit-packs",
+      "title": "Credit packs",
+      "body": "One-time credit packs never expire, so there is no subscription to cancel. If a pack turns out to be the wrong choice, write through the contact form: unused packs are reviewed case by case, while the generations behind credits already spent are delivered and not refundable. Each pack's price is on the pricing page."
+    },
+    {
+      "id": "free-credits",
+      "title": "Free credits",
+      "body": "Free credits, whether the daily generations you use without an account or the monthly ones that come with Google sign-in, cost nothing and are not refundable. There is nothing to refund, and they never convert into paid credits."
+    },
+    {
+      "id": "charge-problems",
+      "title": "If a charge looks wrong",
+      "body": "Write through the contact form with the email address on your receipt, the amount, the date, and what you expected instead. Every request is reviewed by the owner personally, and a genuine billing error is put right. Disputes opened with your card issuer before a message slows everything down, so the form is always the faster route."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Nano Banana Refunds & Cancellation",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Nano Banana"
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "title": "Nano Banana: Free AI Image Generator & Editor",
+  "description": "Create and edit images with the Nano Banana model, free. One image a day without an account, 30 a month when you sign in. Generate from text or edit any photo by instruction.",
+  "h1": "Nano Banana: Free AI Image Generator & Editor",
+  "heroText": "Nano Banana turns a sentence into a finished picture. Type what you want, and the Nano Banana model draws it; paste in a photo and describe a change, and it edits that photo for you. Your first image is free with no account at all — one image a day, right on this page. Sign in with Google when you want more and you get 30 image generations a month, still free. Generation runs on our server, so there is nothing to install: write the prompt, press generate, and the finished image appears here a few seconds later.",
+  "ctas": [
+    {
+      "label": "Generate an image",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See plans and prices",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "hero",
+      "title": "What this tool does",
+      "body": "Nano Banana is an AI image editor and generator built on Google's Gemini image models. It does two jobs: it draws a new image from your description, and it changes an existing image the way you describe.",
+      "items": [
+        {
+          "title": "Generate from text",
+          "body": "Describe the picture you want — subject, style, mood, the words it should contain — and the model renders it. It handles legible text inside images, so posters and mockups come out with readable words."
+        },
+        {
+          "title": "Image to image editing",
+          "body": "Upload a photo and describe the edit: swap the background, recolor an object, fix a detail, change the outfit. The model keeps the parts of the picture you did not ask it to change."
+        },
+        {
+          "title": "Reference images",
+          "body": "Give it one or more photos to work from — a product, a character, a face — and it carries that subject into a new scene while keeping it recognizable."
+        },
+        {
+          "title": "Nothing to install",
+          "body": "It works in your browser. Images are generated on our server with Google's Nano Banana model and returned to the page."
+        }
+      ],
+      "image": {
+        "src": "/images/slots/home-hero.png",
+        "alt": "A generated poster-style image produced from a text prompt with the Nano Banana model",
+        "credit": "Google DeepMind",
+        "sourceUrl": "https://deepmind.google/models/gemini/image/"
+      }
+    },
+    {
+      "id": "capabilities",
+      "title": "What free gets you",
+      "body": "You can try the full tool before any payment. Here is exactly where the free path ends and what the paid plans add.",
+      "items": [
+        {
+          "title": "Free without an account",
+          "body": "One image generation a day, every day, no sign-up. The result appears on the page and you can download it; free downloads carry a small watermark."
+        },
+        {
+          "title": "Free with a Google sign-in",
+          "body": "30 image generations a month, replacing the daily one. Same tool, same model, more of it."
+        },
+        {
+          "title": "Nano Banana Pro and 4K",
+          "body": "Paid plans unlock the Nano Banana Pro model for image generation and editing at up to 4K resolution, and remove the watermark. The full breakdown is on the [pricing page](/pricing/)."
+        },
+        {
+          "title": "Where your images run",
+          "body": "Generation happens on our server, not on your device, so a modest laptop or phone works fine. What we keep and for how long is written in the [privacy policy](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Questions people ask",
+      "body": "The short answers, in plain words."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What model does Nano Banana use?",
+      "answer": "Google's Nano Banana image model, part of the Gemini family. Google describes its capabilities — text-to-image generation, mask-based editing, subject consistency and legible text rendering — on the official [Google DeepMind model page](https://deepmind.google/models/gemini/image/). Paid plans on this site use the Nano Banana Pro variant, which supports output up to 4K resolution."
+    },
+    {
+      "question": "Do I need an account to try it?",
+      "answer": "No. The tool works on this page with no sign-up: your first image generation each day is free and anonymous. Sign in with Google only when you want the 30 free monthly generations instead of one a day. We never ask for payment details before you have seen a real result."
+    },
+    {
+      "question": "What happens when I run out of generations?",
+      "answer": "You see an honest message, not a broken tool. It tells you which allowance you used and gives you the next step: sign in with Google for the monthly free allowance, or look at the [paid plans](/pricing/) if you need more. Nothing is generated pretending to be your result."
+    },
+    {
+      "question": "Who can see my prompts and images?",
+      "answer": "Your prompt and any reference image are sent to our server to generate the result. They are used for your request and not kept afterwards unless you save the image yourself. The full picture, including retention and your deletion rights, is in the [privacy policy](/privacy/)."
+    },
+    {
+      "question": "Can I use the images commercially?",
+      "answer": "The images you generate are yours to use. If you publish content professionally or produce images at volume, the paid plans exist for exactly that: more monthly generations, the Pro model with 4K resolution, and watermark-free downloads. Use of the service is subject to our [terms of service](/terms/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Nano Banana",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web",
+        "description": "Free AI image generator and editor built on Google's Nano Banana model (Gemini). Generate images from text, edit photos by instruction, up to 4K resolution on paid plans.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "9.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Studio",
+            "price": "29.99",
+            "priceCurrency": "USD"
+          }
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "Nano Banana"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What model does Nano Banana use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Google's Nano Banana image model, part of the Gemini family."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need an account to try it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The tool works with no sign-up: your first image generation each day is free and anonymous."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens when I run out of generations?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An honest message gives the next step: sign in for the monthly free allowance, or look at the paid plans."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who can see my prompts and images?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They are sent to our server for your request and not kept afterwards unless you save the image."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

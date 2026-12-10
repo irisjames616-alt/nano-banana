@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-09T03:41:47.440Z",
+  "assets": {
+    "/images/slots/home-hero.png": {
+      "path": "/images/slots/home-hero.png",
+      "width": 1880,
+      "height": 1058,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A glossy 3D pill-shaped capsule displaying glowing terminal text reading 'How do large language models work?', set against a soft lavender background with halftone dot patterns.",
+      "subjectTags": [
+        "3d render",
+        "capsule",
+        "text",
+        "ai",
+        "terminal",
+        "purple"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-09T03:41:47.440Z",
+      "sourceEtag": "f7207635c1a6d1924a7a4f045ea77c48"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-09T03:41:47.440Z"
+  }
+}

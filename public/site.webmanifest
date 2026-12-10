@@ -1,0 +1,16 @@
+{
+  "name": "Nano Banana",
+  "short_name": "Nano Banana",
+  "description": "Generate and edit images with the Nano Banana model. Try it free, no account needed — see your first image before you sign up.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffd43b",
+  "theme_color": "#ffd43b",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Nano Banana Terms of Service",
+  "description": "The rules for using Nano Banana: how generation works, what free credits give you, one credit per image, acceptable use, and the SynthID watermark on every output.",
+  "h1": "Nano Banana Terms of Service",
+  "heroText": "These terms set out how Nano Banana works and what you agree to by using it. The short version: generate and edit images honestly, use only images you have the right to use, and treat the allowance and paid plans as they are described on the pricing page.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How the service works",
+      "body": "Nano Banana generates images from your text prompt, with an optional reference image, and edits existing images from a text instruction. Generation runs on Google's Nano Banana image models, currently Nano Banana 3, and the finished image is returned in your browser at up to 2K resolution. See [Google's Nano Banana documentation](https://ai.google.dev/gemini-api/docs/image-generation) for what the model family does. Each generation costs one credit: the credits-per-image rate is 1 credit = 1 image, on every plan and credit pack alike."
+    },
+    {
+      "id": "allowances",
+      "title": "Allowances and free credits",
+      "body": "Nano Banana free credits are the generations you use without paying. Without an account you get 1 image generation a day; signed in with Google, that becomes 30 image generations a month, replacing the daily allowance rather than adding to it. Paid plans and one-time credit packs are priced on the [pricing page](/pricing/), and unused pack credits do not expire."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Use only images you own or have permission to edit. Do not generate content that is illegal, deceptive, harassing, or that infringes someone else's rights, and do not try to bypass allowances or payment. Your use of the underlying model is also subject to [Google's generative AI prohibited use policy](https://policies.google.com/terms/generative-ai/use-policy). Breaking these rules can mean losing access to the site."
+    },
+    {
+      "id": "generated-content",
+      "title": "Generated images and the SynthID watermark",
+      "body": "Every image the models produce carries a SynthID watermark, Google's invisible marker for AI-generated content, added the moment the image is created. It does not change how the image looks, and it can be checked with tools such as [Google's SynthID Detector](https://deepmind.google/technologies/synthid/). This site cannot remove it, and you should not present generated images as human-made work where that would deceive."
+    },
+    {
+      "id": "payment-and-cancellation",
+      "title": "Payment and cancellation",
+      "body": "Paid plans renew at the interval you chose until cancelled, and you can cancel at any time; what happens to the remaining period and to unused credits is set out on the [refunds and cancellation page](/refund/). Questions about any of these terms go through the [contact form](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Nano Banana Terms of Service",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Nano Banana"
+    }
+  }
+}
