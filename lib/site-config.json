@@ -161,7 +161,7 @@
       "path": "/cookies/",
       "contentKey": "cookies",
       "title": "Nano Banana Cookie Policy",
-      "description": "The cookies Nano Banana uses today, and the ones the paid plan and its payment step will set when it launches. How to control them.",
+      "description": "The cookies Nano Banana sets: only what sign-in and checkout need, plus the cookies Google and Stripe set during their own steps. How to control them.",
       "index": true,
       "canonical": "/cookies/",
       "navLabel": "Cookie Policy",
