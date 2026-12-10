@@ -38,7 +38,7 @@ const PRO_MONTHLY: PlanCard = {
   name: "Pro",
   priceBig: "$4.99",
   struck: "$9.99",
-  priceNote: "for your first month, then $9.99 a month",
+  priceNote: "for your first month",
   tag: "Most popular",
   bullets: [
     "90 image generations a month",
@@ -95,15 +95,12 @@ const PACKS: PlanCard[] = [
   },
 ];
 
-function CheckoutCta({ plan }: { plan: string }) {
+function CheckoutCta({ plan, name }: { plan: string; name: string }) {
   // Free-first launch: payments are not connected, so no checkout control is
-  // offered anywhere — the paid cards stay as "coming soon" notes.
+  // offered anywhere. The one shared "coming soon" note stands above the
+  // grid (PricingPage); each paid card carries only its own quiet label.
   void plan;
-  return (
-    <p className="nb-checkout-note">
-      Paid plans are coming soon. Free use needs no account.
-    </p>
-  );
+  return <span className="nb-plan-soon">{name} — coming soon</span>;
 }
 
 export function PlanTile({ card }: { card: PlanCard }) {
@@ -125,7 +122,7 @@ export function PlanTile({ card }: { card: PlanCard }) {
       </ul>
       {card.cta ? (
         card.cta.plan ? (
-          <CheckoutCta plan={card.cta.plan} />
+          <CheckoutCta plan={card.cta.plan} name={card.name} />
         ) : (
           <a className="btn btn-secondary" href="/">
             {card.cta.label}

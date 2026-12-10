@@ -31,7 +31,7 @@ function Faq({ faq }: { faq: PageContent["faq"] }) {
   return (
     <div className="nb-faq">
       {faq.map((item) => (
-        <details key={item.question}>
+        <details key={item.question} className="nb-faq-item">
           <summary>{item.question}</summary>
           <CopyBody text={item.answer} />
         </details>
@@ -84,6 +84,15 @@ export function HomePage({ content, config }: NativeRouteProps) {
               <CopyBody text={sections.find((s) => s.id === "faq")?.body ?? ""} />
             </div>
             <Faq faq={content.faq} />
+            <figure className="nb-section-media">
+              <img
+                src="/images/slots/home-hero.png"
+                alt="A poster-style abstract artwork of layered yellow and deep-brown crescent shapes"
+                width={1200}
+                height={630}
+                loading="lazy"
+              />
+            </figure>
           </section>
 
           <section className="nb-closing">

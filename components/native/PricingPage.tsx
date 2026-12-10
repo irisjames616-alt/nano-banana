@@ -76,17 +76,21 @@ export function PricingPage({ content, config }: NativeRouteProps) {
           <div className="nb-page-lede"><CopyBody text={content.heroText ?? ""} /></div>
         </div>
 
-        <section className="nb-section" aria-labelledby="nb-pricing-plans-h">
+        <section className="nb-section" id="plans" aria-labelledby="nb-pricing-plans-h">
           <div className="nb-container">
             <h2 id="nb-pricing-plans-h">{plans?.title ?? "Plans"}</h2>
             {plans?.body ? <div className="nb-prose"><CopyBody text={plans.body} /></div> : null}
             <PlanGrid />
+            <p className="nb-checkout-note">
+              Paid plans are coming soon. Free use needs no account.
+            </p>
           </div>
         </section>
 
         {rest.map((sec) => (
           <section
             key={sec.id}
+            id={sec.id}
             className={sec.id === "comparison" ? "nb-section nb-section-alt" : "nb-section"}
             aria-labelledby={`nb-pricing-${sec.id}-h`}
           >
@@ -96,6 +100,21 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                 <div className="nb-prose"><CopyBody text={sec.body} /></div>
               ) : null}
               <SectionTable table={sec.table ?? null} />
+              {sec.id === "per-image-cost" ? (
+                <figure className="nb-section-media">
+                  <img
+                    src="/images/pricing-calculator.png"
+                    alt="A flat illustration of a calculator, a notebook with tally lines and a pen"
+                    width={1200}
+                    height={630}
+                    loading="lazy"
+                  />
+                  <figcaption>
+                    Working the numbers out before you pay: every plan&apos;s price divides
+                    cleanly into its images.
+                  </figcaption>
+                </figure>
+              ) : null}
             </div>
           </section>
         ))}
@@ -104,7 +123,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
           const faqSec = byId("faq");
           if (!faqSec || faq.length === 0) return null;
           return (
-            <section className="nb-section" aria-labelledby="nb-pricing-faq-h">
+            <section className="nb-section" id="faq" aria-labelledby="nb-pricing-faq-h">
               <div className="nb-container nb-faq">
                 <h2 id="nb-pricing-faq-h">{faqSec.title}</h2>
                 {faqSec.body ? <p className="nb-hint">{faqSec.body}</p> : null}

@@ -1,4 +1,56 @@
 {
+  "/images/contact-note.png": {
+    "width": 1200,
+    "height": 810,
+    "variants": [
+      {
+        "src": "/images/derived/contact-note.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/contact-note.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/contact-note.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/contact-note.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/pricing-calculator.png": {
+    "width": 1200,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/images/derived/pricing-calculator.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pricing-calculator.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pricing-calculator.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/pricing-calculator.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
   "/images/slots/home-hero.png": {
     "width": 1880,
     "height": 1058,

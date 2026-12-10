@@ -18,13 +18,24 @@ export function ContactPage({ content, config, route }: NativeRouteProps) {
             <section key={section.id} className="nb-section" id={section.id}>
               <h2>{section.title}</h2>
               <CopyBody text={section.body} />
+              {section.id === "what-to-write" ? (
+                <figure className="nb-section-media">
+                  <img
+                    src="/images/contact-note.png"
+                    alt="A flat illustration of a written note beside an envelope"
+                    width={1200}
+                    height={630}
+                    loading="lazy"
+                  />
+                </figure>
+              ) : null}
             </section>
           ))}
           {faq.length ? (
             <section className="nb-section" id="faq">
               <h2>Frequently asked questions</h2>
               {faq.map((item) => (
-                <details key={item.question} className="nb-faq">
+                <details key={item.question} className="nb-faq-item">
                   <summary>{item.question}</summary>
                   <CopyBody text={item.answer} />
                 </details>
