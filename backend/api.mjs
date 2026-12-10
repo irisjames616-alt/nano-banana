@@ -22,6 +22,23 @@ function err(status, code, detail) {
 function id(prefix) {
   return `${prefix}_${crypto.randomUUID().replace(/-/g, "").slice(0, 18)}`;
 }
+function evtId() {
+  const hex = crypto.randomUUID().replace(/-/g, "");
+  return `evt_${hex.slice(0, 16)}`;
+}
+
+// The site's event record (owner-accounts.md "Events"): one row in
+// shipsite_events at the moment a key action happens.
+async function recordEvent(db, name, path, props = null, sid = null) {
+  try {
+    await db.prepare(
+      `INSERT INTO shipsite_events (id, sid, name, path, props, occurred_at) VALUES (?1, ?2, ?3, ?4, ?5, ?6)`
+    ).bind(evtId(), sid ?? null, name, path ?? null, props ? JSON.stringify(props) : null, Date.now()).run();
+  } catch {
+    // A failed event write must never break the visitor's action.
+  }
+}
+
 function hourKey(t) { return new Date(t).toISOString().slice(0, 13); }
 function dayKey(t) { return new Date(t).toISOString().slice(0, 10); }
 function monthKey(t) { return new Date(t).toISOString().slice(0, 7); }
@@ -246,6 +263,8 @@ export async function handleApi(request, env, ctx) {
   // (pro, pro-annual, studio, studio-annual, pack-100, pack-250).
   planId = planId.replace(/-/g, "_");
   if (!PLANS.includes(planId)) return err(400, "unknown_plan", planId || null);
+  // The visitor has asked to start a checkout: record it at this moment.
+  await recordEvent(db, "checkout", "/pricing", { plan: planId }, parseCookies(request.headers.get("Cookie"))[COOKIE_S] ?? null);
     if (!env.PAYMENT_PROVIDER) {
       if (method === "GET" && wantsHtml) {
         return htmlPage("Checkout not connected yet", "Payment is not set up for this site yet, so plans cannot be bought right now. Everything else on the site works — try the generator below, and check back soon.");
@@ -260,6 +279,12 @@ export async function handleApi(request, env, ctx) {
   }
 
   if (path === "/api/pay/webhook" && method === "POST") {
+    // A purchase is recorded at the moment the platform reports it.
+    try {
+      const wbody = await readBody(request);
+      const kind = (wbody.json?.type ?? wbody.json?.event ?? "").toString();
+      if (kind) await recordEvent(db, "purchase", "/pricing", { type: kind.slice(0, 100) }, null);
+    } catch { /* fall through to the not-ready answer */ }
     if (!env.PAYMENT_PROVIDER) return err(503, "payments_not_connected");
     return err(503, "payments_not_ready");
   }
@@ -270,6 +295,21 @@ export async function handleApi(request, env, ctx) {
       return err(503, "payments_not_connected");
     }
     return err(503, "payments_not_ready");
+  }
+
+  // ----- site events ------------------------------------------------------
+  if (path === "/api/_site/events" && method === "POST") {
+    let body;
+    try { body = await readBody(request, 64 * 1024); } catch { return err(400, "bad_request"); }
+    const payload = body.json;
+    const name = (payload?.name ?? "").toString();
+    const ALLOWED = ["task_start", "task_complete", "export", "checkout", "purchase", "price_view", "page_view"];
+    if (!ALLOWED.includes(name)) return err(400, "unknown_event", name || null);
+    const eventPath = (payload?.path ?? "").toString().slice(0, 300) || null;
+    const props = payload?.props && typeof payload.props === "object" ? payload.props : null;
+    const sid = parseCookies(request.headers.get("Cookie"))[COOKIE_S] ?? null;
+    await recordEvent(env.DB, name, eventPath, props, sid);
+    return json({ ok: true });
   }
 
   // ----- contact ----------------------------------------------------------

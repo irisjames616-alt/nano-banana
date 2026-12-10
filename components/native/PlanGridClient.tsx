@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
+import { track } from "@/lib/events";
 
 /**
  * The interactive half of the pricing page: the monthly/yearly toggle (both
@@ -137,6 +138,11 @@ export function PlanTile({ card }: { card: PlanCard }) {
 
 export function PlanGrid() {
   const [billing, setBilling] = useState<"monthly" | "yearly">("monthly");
+  // The visitor has seen the prices: record price_view once the pricing
+  // grid is on screen, not on page load of any other route.
+  useEffect(() => {
+    track("price_view");
+  }, []);
   return (
     <>
       <div className="nb-billing" role="group" aria-label="Billing period">
