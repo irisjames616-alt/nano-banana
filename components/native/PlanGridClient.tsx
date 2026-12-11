@@ -97,13 +97,10 @@ const PACKS: PlanCard[] = [
 
 function CheckoutCta({ plan }: { plan: string }) {
   // Free-first launch: payments are not connected, so no checkout control is
-  // offered anywhere — the paid cards stay as "coming soon" notes.
+  // offered anywhere — the paid cards stay as "coming soon" notes. The note
+  // is shown once, on the grid, not on every card.
   void plan;
-  return (
-    <p className="nb-checkout-note">
-      Paid plans are coming soon. Free use needs no account.
-    </p>
-  );
+  return null;
 }
 
 export function PlanTile({ card }: { card: PlanCard }) {
@@ -188,10 +185,13 @@ export function PlanGrid() {
         <PlanTile card={STUDIO_ANNUAL} />
       </div>
 
+      <p className="nb-checkout-note">
+        Paid plans are coming soon. Free use needs no account.
+      </p>
       <p className="nb-plan-trust">
-        Refunds and cancellation: unused credit packs are refundable within 14 days;
-        subscriptions can be cancelled at any time and no further charges apply after
-        cancelling. See the <a href="/refund/">refund policy</a> for the details.
+        Cancellation: subscriptions can be cancelled at any time and no further
+        charges apply after cancelling. The details are on the{" "}
+        <a href="/refund/">refund policy</a> page.
       </p>
       <p className="nb-plan-stats" aria-live="polite">
         {recent === null

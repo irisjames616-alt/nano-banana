@@ -3,6 +3,7 @@
   "description": "Create and edit images with the Nano Banana model, free. One image a day without an account, 30 a month when you sign in. Generate from text or edit any photo by instruction.",
   "h1": "Nano Banana: Free AI Image Generator & Editor",
   "heroText": "Nano Banana turns a sentence into a finished picture. Type what you want, and the Nano Banana model draws it; paste in a photo and describe a change, and it edits that photo for you. Your first image is free with no account at all — one image a day, right on this page. Sign in with Google when you want more and you get 30 image generations a month, still free. Generation runs on our server, so there is nothing to install: write the prompt, press generate, and the finished image appears here a few seconds later.",
+  "updatedAt": "2026-12-09",
   "ctas": [
     {
       "label": "Generate an image",

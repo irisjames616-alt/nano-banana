@@ -19,8 +19,10 @@ export function ContactForm() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
+          name: String(body.get("name") ?? ""),
           email: String(body.get("email") ?? ""),
           message: String(body.get("message") ?? ""),
+          path: window.location.pathname,
         }),
       });
       const data = (await res.json().catch(() => ({}))) as { stored?: boolean; ok?: boolean; error?: string };
@@ -46,6 +48,17 @@ export function ContactForm() {
 
   return (
     <form className="nb-contact-form" data-shipsite-contact onSubmit={onSubmit} noValidate>
+      <label className="field-label" htmlFor="contact-name">
+        Your name
+      </label>
+      <input
+        id="contact-name"
+        className="field"
+        type="text"
+        name="name"
+        autoComplete="name"
+        placeholder="Your name"
+      />
       <label className="field-label" htmlFor="contact-email">
         Your email
       </label>

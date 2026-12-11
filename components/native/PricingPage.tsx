@@ -76,7 +76,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
           <div className="nb-page-lede"><CopyBody text={content.heroText ?? ""} /></div>
         </div>
 
-        <section className="nb-section" aria-labelledby="nb-pricing-plans-h">
+        <section id="plans" className="nb-section" aria-labelledby="nb-pricing-plans-h">
           <div className="nb-container">
             <h2 id="nb-pricing-plans-h">{plans?.title ?? "Plans"}</h2>
             {plans?.body ? <div className="nb-prose"><CopyBody text={plans.body} /></div> : null}
@@ -87,6 +87,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
         {rest.map((sec) => (
           <section
             key={sec.id}
+            id={sec.id}
             className={sec.id === "comparison" ? "nb-section nb-section-alt" : "nb-section"}
             aria-labelledby={`nb-pricing-${sec.id}-h`}
           >
@@ -104,7 +105,7 @@ export function PricingPage({ content, config }: NativeRouteProps) {
           const faqSec = byId("faq");
           if (!faqSec || faq.length === 0) return null;
           return (
-            <section className="nb-section" aria-labelledby="nb-pricing-faq-h">
+            <section id="faq" className="nb-section" aria-labelledby="nb-pricing-faq-h">
               <div className="nb-container nb-faq">
                 <h2 id="nb-pricing-faq-h">{faqSec.title}</h2>
                 {faqSec.body ? <p className="nb-hint">{faqSec.body}</p> : null}

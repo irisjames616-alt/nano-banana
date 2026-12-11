@@ -657,3 +657,22 @@ textarea.text-input { resize: vertical; min-height: 110px; }
   .nb-submit, .nb-primary { min-height: 46px; }
   .ss-header { padding-top: 3px; padding-bottom: 3px; }
 }
+
+/* Skip link: off-screen until a keyboard visitor focuses it. */
+.nb-skip {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: var(--surface, #fff);
+  color: var(--text, #201600);
+  padding: 10px 16px;
+  border-radius: 0 0 8px 0;
+}
+.nb-skip:focus { left: 0; }
+
+.nb-updated { margin-top: 8px; font-size: 0.85rem; color: var(--text-muted); }
+.nb-updated time { font-variant-numeric: tabular-nums; }
+
+.nb-doc-items { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.nb-doc-items li strong { display: block; margin-bottom: 4px; }

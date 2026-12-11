@@ -18,6 +18,16 @@ export function ContactPage({ content, config, route }: NativeRouteProps) {
             <section key={section.id} className="nb-section" id={section.id}>
               <h2>{section.title}</h2>
               <CopyBody text={section.body} />
+              {(section.items ?? []).length ? (
+                <ul className="nb-doc-items">
+                  {section.items!.map((item) => (
+                    <li key={item.title}>
+                      <strong>{item.title}</strong>
+                      <CopyBody text={item.body} />
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
             </section>
           ))}
           {faq.length ? (

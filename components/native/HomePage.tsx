@@ -52,6 +52,11 @@ export function HomePage({ content, config }: NativeRouteProps) {
           <section className="nb-hero" id="tool">
             <h1 className="nb-hero-title">{content.title}</h1>
             <div className="nb-hero-lede"><CopyBody text={content.heroText} /></div>
+            {content.updatedAt ? (
+              <p className="nb-updated">
+                Last updated: <time dateTime={content.updatedAt}>{new Date(`${content.updatedAt}T00:00:00`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</time>
+              </p>
+            ) : null}
             <div className="nb-tool-wrap">
               <ImageEditorTool s={imageEditorStrings(config.language ?? "en")} pricingHref={pricingHref} />
             </div>
@@ -60,7 +65,7 @@ export function HomePage({ content, config }: NativeRouteProps) {
           {sections
             .filter((section) => section.id !== "faq")
             .map((section) => (
-            <section key={section.id} className="nb-section" id={section.id === "hero" ? "about" : section.id}>
+            <section key={section.id} className="nb-section" id={section.id}>
               <h2>{section.title}</h2>
               <div className="nb-prose">
                 <CopyBody text={section.body} />

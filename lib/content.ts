@@ -71,6 +71,7 @@ export type PageContent = {
   eyebrow?: string;
   h1: string;
   heroText: string;
+  updatedAt?: string;
   ctas: PageCta[];
   sections: PageSection[];
   faq?: { question: string; answer: string }[];

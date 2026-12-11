@@ -9,7 +9,12 @@ import { track } from "@/lib/events";
 export function PageViewTracker() {
   const pathname = usePathname();
   useEffect(() => {
-    track("page_view");
+    // The visit event: a page_view whose props carry entrance: true, as the
+    // first page view of a tab does (keyed per tab in sessionStorage).
+    const key = "nb-entrance-seen";
+    const first = window.sessionStorage.getItem(key) === null;
+    if (first) window.sessionStorage.setItem(key, "1");
+    track("page_view", first ? { entrance: true } : undefined);
   }, [pathname]);
   return null;
 }

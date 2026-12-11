@@ -41,12 +41,15 @@ export function SiteHeader({ config, route, currentPath }: { config: SiteConfig;
     );
   });
   return (
-    <Header
+    <>
+      <a className="nb-skip" href="#main">Skip to main content</a>
+      <Header
       brand={<a href="/" className="nb-brand-link" aria-label="Nano Banana home">{brandMark(config.brandLogo)}</a>}
       links={links}
       actions={null}
       menuLabel="Menu"
     />
+    </>
   );
 }
 

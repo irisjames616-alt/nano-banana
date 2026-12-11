@@ -340,8 +340,11 @@ export async function handleApi(request, env, ctx) {
     const used = await usedCount(db, vkey, "contact", hourKey(Date.now()));
     if (used >= 20) return err(429, "rate_limited", "Too many messages this hour — please try again later.");
     await bumpUsage(db, vkey, "contact", hourKey(Date.now()));
-    await db.prepare(`INSERT INTO shipsite_contact_messages (message, email, created_at) VALUES (?1, ?2, ?3)`)
-      .bind(message.slice(0, 5000), email.slice(0, 200) || null, Date.now()).run();
+    const name = (payload?.name ?? body.form?.get("name") ?? "").toString().trim().slice(0, 200);
+    const pagePath = (payload?.path ?? body.form?.get("path") ?? new URL(request.url).pathname).toString().slice(0, 300);
+    const msgId = `msg_${crypto.randomUUID().replace(/-/g, "").slice(0, 16)}`;
+    await db.prepare(`INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?1, ?2, ?3, ?4)`)
+      .bind(msgId, pagePath, JSON.stringify({ name: name || null, email: email.slice(0, 200) || null, message: message.slice(0, 5000) }), new Date().toISOString()).run();
     return json({ ok: true }, 200, vCookies);
   }
 
