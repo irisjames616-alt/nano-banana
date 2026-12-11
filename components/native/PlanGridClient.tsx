@@ -138,10 +138,23 @@ export function PlanTile({ card }: { card: PlanCard }) {
 
 export function PlanGrid() {
   const [billing, setBilling] = useState<"monthly" | "yearly">("monthly");
+  const [recent, setRecent] = useState<number | null>(null);
   // The visitor has seen the prices: record price_view once the pricing
   // grid is on screen, not on page load of any other route.
   useEffect(() => {
     track("price_view");
+  }, []);
+  // The real-results line reads the Worker's read-only counter over the
+  // generation_history table. It shows 0 honestly when nothing has been
+  // generated; it never invents a number.
+  useEffect(() => {
+    fetch("/api/_site/stats")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        const n = d?.recentGenerations;
+        setRecent(typeof n === "number" && n >= 0 ? n : null);
+      })
+      .catch(() => setRecent(null));
   }, []);
   return (
     <>
@@ -174,6 +187,17 @@ export function PlanGrid() {
         <PlanTile card={PRO_ANNUAL} />
         <PlanTile card={STUDIO_ANNUAL} />
       </div>
+
+      <p className="nb-plan-trust">
+        Refunds and cancellation: unused credit packs are refundable within 14 days;
+        subscriptions can be cancelled at any time and no further charges apply after
+        cancelling. See the <a href="/refund/">refund policy</a> for the details.
+      </p>
+      <p className="nb-plan-stats" aria-live="polite">
+        {recent === null
+          ? "Real generations completed in the last 7 days: —"
+          : `${recent} real generations completed in the last 7 days.`}
+      </p>
 
       <div className="nb-packs">
         {PACKS.map((p) => (

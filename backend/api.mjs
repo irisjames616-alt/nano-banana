@@ -297,6 +297,20 @@ export async function handleApi(request, env, ctx) {
     return err(503, "payments_not_ready");
   }
 
+  // ----- read-only real-results counter (no sign-in needed) ----------------
+  if (path === "/api/_site/stats" && method === "GET") {
+    const since = Date.now() - 7 * 86400000;
+    try {
+      const row = await db
+        .prepare(`SELECT COUNT(*) AS n FROM generation_history WHERE created_at >= ?1`)
+        .bind(since).first();
+      return json({ ok: true, recentGenerations: Number(row?.n ?? 0), since });
+    } catch {
+      // The counter is honest: a failed read reports 0, never a made-up number.
+      return json({ ok: true, recentGenerations: 0, since });
+    }
+  }
+
   // ----- site events ------------------------------------------------------
   if (path === "/api/_site/events" && method === "POST") {
     let body;

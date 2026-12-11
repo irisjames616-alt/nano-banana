@@ -594,6 +594,12 @@ textarea.text-input { resize: vertical; min-height: 110px; }
 .nb-table th { background: var(--surface-deep); font-family: var(--font-display); }
 .nb-table-figure { font-size: 0.9rem; color: var(--text-muted); margin-top: 6px; }
 .nb-table-checked { font-size: 0.88rem; color: var(--text-muted); }
+/* Column names never wrap into two lines ("Credits expire"); body cells still do. */
+.nb-table th { white-space: nowrap; }
+/* Trust lines beside the plans: refund/cancellation note and the real-results
+   count read from GET /api/_site/stats (0 is shown honestly). */
+.nb-plan-trust { font-size: 0.92rem; color: var(--text-muted); margin-top: 14px; max-width: 80ch; }
+.nb-plan-stats { font-size: 0.92rem; margin-top: 6px; }
 
 /* ---- FAQ / docs / contact ---- */
 .nb-faq { max-width: 72ch; display: flex; flex-direction: column; gap: var(--space-2); }
