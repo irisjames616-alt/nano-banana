@@ -75,6 +75,11 @@ export function PricingPage({ content, config }: NativeRouteProps) {
         <div className="nb-container nb-page-head">
           <h1>{content.h1 || content.title}</h1>
           <div className="nb-page-lede"><CopyBody text={content.heroText ?? ""} /></div>
+          {content.updatedAt ? (
+            <p className="nb-updated">
+              Last updated: <time dateTime={content.updatedAt}>{new Date(`${content.updatedAt}T00:00:00`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</time>
+            </p>
+          ) : null}
         </div>
 
         <section id="plans" className="nb-section" aria-labelledby="nb-pricing-plans-h">
