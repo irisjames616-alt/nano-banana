@@ -218,10 +218,10 @@
       "contentKey": "about",
       "role": "about",
       "title": "About Nano Banana — What This Site Is",
-      "description": "What Nano Banana is and who it's for: a browser-based AI image editor with free first-screen edits, no sign-up wall, and plans on the way.",
+      "description": "About the Nano Banana site: what this browser-based AI image editor is, who maintains it, how to try it free, and where pricing and plans stand.",
       "index": true,
       "navLabel": "About",
-      "lastModified": "2026-12-11",
+      "lastModified": "2026-12-12",
       "canonical": "/about/"
     }
   ],
