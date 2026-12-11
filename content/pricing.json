@@ -52,7 +52,7 @@
         },
         {
           "title": "Pro",
-          "body": "90 image generations a month, Nano Banana Pro, up to 4K resolution, no watermark. New customers get their first month at the introductory price shown on the plan card."
+          "body": "$4.99 for your first month, then $9.99 a month. 90 image generations a month, Nano Banana Pro, up to 4K resolution, no watermark."
         },
         {
           "title": "Pro yearly",
@@ -367,7 +367,7 @@
             "name": "Are refunds available?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Unused credit packs are refundable within 14 days; subscriptions are not refunded for a period already used."
+              "text": "Refund terms are on the [Refunds & Cancellation](/refund/) page; subscriptions are not refunded for a period already used."
             }
           },
           {
