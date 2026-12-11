@@ -1,0 +1,64 @@
+{
+  "title": "About Nano Banana — What This Site Is",
+  "description": "What Nano Banana is and who it's for: a browser-based AI image editor with free first-screen edits, no sign-up wall, and plans on the way.",
+  "h1": "About Nano Banana",
+  "heroText": "Nano Banana is an AI image editor powered by the Nano Banana model, running entirely in your browser. Type what you want changed or created, see the result, and download it — you can try your first edits free on the opening screen, with no account required to start.",
+  "ctas": [
+    {
+      "label": "Try the editor",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See pricing",
+      "href": "/pricing/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-is",
+      "title": "What this is",
+      "body": "One model, one editor. Nano Banana is a web-based image editor built around a single AI model, so there are no model pickers, no credit-conversion tables to learn and nothing to install. Everything happens in the browser tab you already have open."
+    },
+    {
+      "id": "who-it-is-for",
+      "title": "Who it is for",
+      "body": "Anyone with an image idea who wants it realized fast: creators and designers working on content right now, and everyday users who just want to describe an edit in plain words instead of learning a tool. No prompt-engineering background needed — write what you want, the way you'd say it."
+    },
+    {
+      "id": "what-you-can-do",
+      "title": "What you can do here",
+      "body": "Edit an image you upload, restyle an existing picture, or generate something new from a simple prompt. Start in the editor itself — you don't sign in to try it, and you can go from idea to a downloaded image in minutes."
+    },
+    {
+      "id": "how-it-works",
+      "title": "How it works and what happens to your images",
+      "body": "You try it free on the first screen, before any account exists. When you create a result, it stays on your own device — your downloads are yours. If you choose a paid plan later, the editor, the model and the per-image cost math are all laid out on the pricing page before you pay anything."
+    },
+    {
+      "id": "honesty",
+      "title": "The honesty behind it",
+      "body": "AI-generated output is disclosed as exactly that, wherever it appears, and where a watermark applies we say so rather than hiding it. For clarity on another point: this site is not affiliated with Google. We build on the Nano Banana model because it is good; we make no claim to be its maker."
+    },
+    {
+      "id": "where-its-going",
+      "title": "Where it is going",
+      "body": "Pro and Studio plans with more credits are on the way, alongside the free tier. Current plans, prices and the per-image cost breakdown live on the pricing page, and if a purchase isn't right for you, our [refund terms](/refund/) are there to read too."
+    },
+    {
+      "id": "the-point",
+      "title": "What this site is for",
+      "body": "A single, transparent tool. One model done well, the effect visible before you sign up, and the cost of every image spelled out before you pay. That is the whole idea — if it matches the image job in front of you, open the editor and try it."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need an account to use the editor?",
+      "answer": "No. Your first-screen edits are free without any sign-up, so you can test the model on your own image before creating an account."
+    },
+    {
+      "question": "Is Nano Banana affiliated with Google?",
+      "answer": "No. This is an independent site built around the Nano Banana model, and it is not affiliated with Google."
+    }
+  ]
+}
