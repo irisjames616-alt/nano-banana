@@ -1,6 +1,7 @@
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { CopyBody } from "./CopyBody";
 import { ContactForm } from "./ContactForm";
+import { BrandedFigure } from "./BrandedFigure";
 import type { NativeRouteProps } from "./registry";
 
 /** Contact — the working form is where the eye lands; approved copy around it. */
@@ -14,6 +15,10 @@ export function ContactPage({ content, config, route }: NativeRouteProps) {
           <h1>{content.title}</h1>
           <CopyBody text={content.heroText} className="nb-hero-lede" />
           <ContactForm />
+          <BrandedFigure
+            src="/images/slots/contact-note.png"
+            alt="A note and envelope on the studio's peel-yellow ground: how to reach the Nano Banana team"
+          />
           {sections.map((section) => (
             <section key={section.id} className="nb-section" id={section.id}>
               <h2>{section.title}</h2>

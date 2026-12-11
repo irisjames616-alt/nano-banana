@@ -52,7 +52,7 @@
         },
         {
           "title": "Pro",
-          "body": "$4.99 for your first month, then $9.99 a month. 90 image generations a month, Nano Banana Pro, up to 4K resolution, no watermark. New customers only on the first-month price."
+          "body": "90 image generations a month, Nano Banana Pro, up to 4K resolution, no watermark. New customers get their first month at the introductory price shown on the plan card."
         },
         {
           "title": "Pro yearly",
@@ -215,12 +215,12 @@
           {
             "cells": [
               "CyberBanana",
-              "$9.99/mo entry plan",
-              "100 credits",
-              "$0.10 per credit"
+              "$9.99/mo Basic plan",
+              "100 credits a month",
+              "per-credit price not published"
             ],
             "status": "unconfirmed",
-            "observedAt": "2026-12-09",
+            "observedAt": "2026-12-12",
             "sourceUrl": "https://www.nano-banana.ai/pricing"
           },
           {
@@ -268,7 +268,7 @@
   "faq": [
     {
       "question": "When am I charged?",
-      "answer": "Subscriptions charge on the day you subscribe and then on the same date each month or year. The first-month $4.99 price on Pro applies to your first payment only; from the second month it is $9.99. Credit packs are one single payment at purchase. Checkout runs through Stripe, and we never see your card details."
+      "answer": "Subscriptions charge on the day you subscribe and then on the same date each month or year. Pro's first-month price applies to your first payment only; from the second month the standard monthly rate on the plan card applies. Credit packs are one single payment at purchase. Checkout runs through Stripe, and we never see your card details."
     },
     {
       "question": "How do I cancel a subscription?",
@@ -351,7 +351,7 @@
             "name": "When am I charged?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Subscriptions charge at purchase and on the same date each cycle; the $4.99 first month applies to the first payment only. Credit packs are one single payment."
+              "text": "Subscriptions charge at purchase and on the same date each cycle; Pro's first-month price applies to the first payment only. Credit packs are one single payment."
             }
           },
           {

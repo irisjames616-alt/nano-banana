@@ -17,7 +17,7 @@ _(none yet)_
 - 2026-12-09 · 视觉方向定为「果皮黄·墨字工坊」：#ffd43b 地面 + #201600 墨字 + 几何果皮弯月签名形（logo/列表符号/侧栏海报）；弃暗底因四个竞品全为暗色包装站，弃居中标题压卡因读作模板。 — why: 工具站首屏须品牌化且不同于竞品（P1/P3）；owner 2026-10-20 反对浅底弱点缀。 (from run_3db42de3-e2d-design)
 
 ## Open issues
-_(none yet)_
+- 2026-12-11 · record_fix only accepts the A1–A30 advice ids; post-launch numbered findings (B1…) cannot be recorded there — verify each on the deployed dev Worker and document the evidence in finish's summary instead. — why: run_4bd3dd05: 8 record_fix calls (B1/B2/B4/B5/B7/B8, pricing anchors, contact text) were all rejected as invalid item ids even though the fixes were built, deployed and verified. (from run_4bd3dd05-4e8)
 
 ## Lessons
 - 2026-12-09 · 首页首屏草稿里不要出现外部 https 直链（如 deepmind.google），render_draft 会以 design_comp_external_url 拒绝；来源署名写成不带链接的文字，外链留给构建阶段的冻结文案。 — why: t2 首次渲染即被拒。 (from run_3db42de3-e2d-design)

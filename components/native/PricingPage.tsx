@@ -1,6 +1,7 @@
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { CopyBody } from "./CopyBody";
 import { PlanGrid } from "./PlanGridClient";
+import { BrandedFigure } from "./BrandedFigure";
 import type { NativeRouteProps } from "./registry";
 
 /**
@@ -97,6 +98,12 @@ export function PricingPage({ content, config }: NativeRouteProps) {
                 <div className="nb-prose"><CopyBody text={sec.body} /></div>
               ) : null}
               <SectionTable table={sec.table ?? null} />
+              {sec.id === "per-image-cost" ? (
+                <BrandedFigure
+                  src="/images/slots/pricing-calculator.png"
+                  alt="Illustration of how a credit is spent per Nano Banana image at each resolution"
+                />
+              ) : null}
             </div>
           </section>
         ))}

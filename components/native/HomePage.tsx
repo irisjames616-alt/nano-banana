@@ -4,6 +4,7 @@ import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { CopyBody } from "./CopyBody";
 import { uiStringsFor, imageEditorStrings } from "@/lib/ui-strings";
 import { ImageEditorTool } from "./ImageEditorTool";
+import { BrandedFigure } from "./BrandedFigure";
 
 /** Inline links in approved copy, e.g. "[pricing page](/pricing/)". */
 
@@ -61,6 +62,11 @@ export function HomePage({ content, config }: NativeRouteProps) {
               <ImageEditorTool s={imageEditorStrings(config.language ?? "en")} pricingHref={pricingHref} />
             </div>
           </section>
+
+          <BrandedFigure
+            src="/images/slots/home-hero.png"
+            alt="The Nano Banana editor: a one-line prompt and an uploaded photo becoming a finished image"
+          />
 
           {sections
             .filter((section) => section.id !== "faq")

@@ -427,6 +427,9 @@ textarea.text-input { resize: vertical; min-height: 110px; }
 .nb-section { padding-block: var(--space-4); }
 .nb-section-alt { background: var(--surface); border-radius: var(--radius-lg); padding: var(--space-4); }
 .nb-prose { max-width: 68ch; }
+/* Page introductions sit wider than prose on purpose; this keeps their measure
+   readable (45-90 characters a line) without narrowing the rest of the page. */
+.nb-page-lede { max-width: 72ch; }
 .nb-prose h2 { font-family: var(--font-display); font-size: 1.55rem; line-height: 1.25; margin: 0 0 var(--space-2); }
 .nb-prose h3 { font-family: var(--font-display); font-size: 1.2rem; margin: var(--space-3) 0 var(--space-1); }
 .nb-prose p { margin: 0 0 var(--space-2); }
@@ -603,16 +606,30 @@ textarea.text-input { resize: vertical; min-height: 110px; }
 
 /* ---- FAQ / docs / contact ---- */
 .nb-faq { max-width: 72ch; display: flex; flex-direction: column; gap: var(--space-2); }
-.nb-faq-item { background: var(--surface); border: 1.5px solid var(--line-strong); border-radius: var(--radius-md); padding: 0; }
-.nb-faq-item summary {
+/* One FAQ look on every page: the card style applies however a page nests its
+   Q&A — a wrapper div with plain details (home), details carrying the class
+   themselves (doc pages) or the pricing page's nb-faq-item. */
+.nb-faq-item, details.nb-faq, .nb-faq details {
+  background: var(--surface); border: 1.5px solid var(--line-strong);
+  border-radius: var(--radius-md); padding: 0;
+}
+details.nb-faq:not(:last-child) { margin-bottom: var(--space-2); }
+.nb-faq-item summary, details.nb-faq > summary {
   cursor: pointer; font-weight: 600; font-family: var(--font-display);
   padding: 14px 16px; min-height: 44px; box-sizing: border-box; list-style: none;
   display: flex; justify-content: space-between; align-items: center; gap: 12px;
 }
-.nb-faq-item summary::-webkit-details-marker { display: none; }
-.nb-faq-item summary::after { content: "+"; font-weight: 700; }
-.nb-faq-item[open] summary::after { content: "–"; }
-.nb-faq-item > div, .nb-faq-item p { padding: 0 16px 14px; margin: 0; }
+.nb-faq-item summary::-webkit-details-marker,
+details.nb-faq summary::-webkit-details-marker { display: none; }
+.nb-faq-item summary::after, details.nb-faq summary::after { content: "+"; font-weight: 700; }
+.nb-faq-item[open] summary::after, details.nb-faq[open] summary::after { content: "–"; }
+.nb-faq-item > div, .nb-faq-item p,
+details.nb-faq > div, details.nb-faq > p { padding: 0 16px 14px; margin: 0; }
+
+/* Branded figures: the planned page media (hero, pricing calculator, contact). */
+.nb-media-figure { margin: var(--space-3) 0; max-width: 760px; }
+.nb-media-figure img { display: block; width: 100%; height: auto; background: #fff; }
+.nb-media-figure figcaption { font-size: 0.9rem; color: var(--text-muted); padding-top: 6px; }
 .nb-pricing-plans-h, .nb-pricing-faq-h { font-family: var(--font-display); font-size: 1.5rem; margin: var(--space-4) 0 var(--space-2); }
 .nb-closing { padding-block: var(--space-5); }
 .nb-contact-form { display: flex; flex-direction: column; gap: var(--space-3); max-width: 560px; }
