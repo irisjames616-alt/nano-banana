@@ -33,10 +33,6 @@
         {
           "title": "Reference images",
           "body": "Give it one or more photos to work from — a product, a character, a face — and it carries that subject into a new scene while keeping it recognizable."
-        },
-        {
-          "title": "Nothing to install",
-          "body": "It works in your browser. Images are generated on our server with Google's Nano Banana model and returned to the page."
         }
       ],
       "image": {
@@ -60,12 +56,8 @@
           "body": "Two things stand out. Text inside images comes out clearer and correctly spelled more often, so posters, ads and mockups need fewer retries. And edits are steadier: change one thing in a photo and the rest — faces, backgrounds, lighting — stays where you left it."
         },
         {
-          "title": "How to use it on this site",
-          "body": "You do not need a separate page or app: the text-to-image generator and the photo editor on this very page run on the latest Nano Banana model. Type a prompt or paste a photo, press generate, and the result appears here a few seconds later."
-        },
-        {
-          "title": "Reference images and edits on the newer models",
-          "body": "Give the newer model a product photo, a character or a face to work from, and it carries that subject into a new scene while keeping it recognizable — the same reference-image job the base model does, held steadier across several images. Upload a photo to the editor above, describe the change, and the edit keeps everything you did not ask it to touch."
+          "title": "What is better on reference images",
+          "body": "Results with an uploaded reference are steadier across several images than on the base model. See [What this tool does](#hero) for what a reference image does."
         }
       ]
     },
@@ -85,10 +77,6 @@
         {
           "title": "Paid plans: Pro and Studio",
           "body": "Pro is $9.99 a month and Studio is $29.99 a month. Both unlock the Nano Banana Pro model for generation and editing at up to 4K resolution and remove the watermark; Studio adds the largest monthly allowance for volume work. The full comparison is on the [pricing page](/pricing/)."
-        },
-        {
-          "title": "Where your images run",
-          "body": "Generation happens on our server, not on your device, so a modest laptop or phone works fine. What we keep and for how long is written in the [privacy policy](/privacy/)."
         }
       ]
     },
