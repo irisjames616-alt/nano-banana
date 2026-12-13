@@ -47,6 +47,29 @@
       }
     },
     {
+      "id": "pro-model",
+      "title": "Nano Banana Pro and Nano Banana 3",
+      "body": "Nano Banana is not one frozen model: Google keeps releasing newer versions, and the two names people search for now are Nano Banana Pro and Nano Banana 3. Both are newer steps of the same Gemini image family that this tool is built on — better at the same two jobs: drawing from a description and editing a photo by instruction.",
+      "items": [
+        {
+          "title": "What Nano Banana Pro and Nano Banana 3 are",
+          "body": "They are the newer generations of Google's Nano Banana image model. \"Pro\" is the higher-capability variant used on paid plans here, and \"Nano Banana 3\" is the community's name for the latest model step. Everything the base model does, they do further: longer prompts followed, more consistent results."
+        },
+        {
+          "title": "What is better than the older model",
+          "body": "Two things stand out. Text inside images comes out clearer and correctly spelled more often, so posters, ads and mockups need fewer retries. And edits are steadier: change one thing in a photo and the rest — faces, backgrounds, lighting — stays where you left it."
+        },
+        {
+          "title": "How to use it on this site",
+          "body": "You do not need a separate page or app: the text-to-image generator and the photo editor on this very page run on the latest Nano Banana model. Type a prompt or paste a photo, press generate, and the result appears here a few seconds later."
+        },
+        {
+          "title": "Reference images and edits on the newer models",
+          "body": "Give the newer model a product photo, a character or a face to work from, and it carries that subject into a new scene while keeping it recognizable — the same reference-image job the base model does, held steadier across several images. Upload a photo to the editor above, describe the change, and the edit keeps everything you did not ask it to touch."
+        }
+      ]
+    },
+    {
       "id": "capabilities",
       "title": "What free gets you",
       "body": "You can try the full tool before any payment. Here is exactly where the free path ends and what the paid plans add. This page was last updated on 2026-12-09.",
