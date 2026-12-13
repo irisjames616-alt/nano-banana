@@ -17,9 +17,11 @@ export function PrivacyPage({ content, config, route }: NativeRouteProps) {
               <h2>{section.title}</h2>
               <CopyBody text={section.body} />
               {"items" in section && section.items ? (
-                <ul>
+                <ul className="nb-doc-items">
                   {section.items.map((item, i) => (
-                    <li key={i}>{typeof item === "string" ? item : item.title}</li>
+                    <li key={i}>
+                      {typeof item === "string" ? item : (<><strong>{item.title}</strong>{item.body}</>)}
+                    </li>
                   ))}
                 </ul>
               ) : null}
