@@ -318,13 +318,15 @@ export function ImageEditorTool({ s, pricingHref }: { s: ImageEditorStrings; pri
               onChange={(e) => setPrompt(e.target.value)}
               disabled={busy}
             />
-            <p className="nb-hint nb-example">
-              <button type="button" className="nb-textlink" data-shipsite-example onClick={() => setPrompt(s.examplePrompt)}>
-                {s.tryExample}
-              </button>
-              <span data-shipsite-example-credit>{s.exampleCredit}</span>
-            </p>
-            <div
+            <details className="nb-more-options">
+              <summary>More options</summary>
+              <p className="nb-hint nb-example">
+                <button type="button" className="nb-textlink" data-shipsite-example onClick={() => setPrompt(s.examplePrompt)}>
+                  {s.tryExample}
+                </button>
+                <span data-shipsite-example-credit>{s.exampleCredit}</span>
+              </p>
+              <div
               className={"nb-drop" + (dragOver ? " is-over" : "")}
               onDragOver={(e) => { e.preventDefault(); setDragOver(true); }}
               onDragLeave={() => setDragOver(false)}
@@ -346,7 +348,8 @@ export function ImageEditorTool({ s, pricingHref }: { s: ImageEditorStrings; pri
                 disabled={busy}
               />
               <p className="nb-hint">{reference ? reference.name : s.referenceHint}</p>
-            </div>
+              </div>
+            </details>
           </div>
         <div className={mode === "edit" ? "nb-field" : "nb-field nb-mode-hidden"}>
             <div
