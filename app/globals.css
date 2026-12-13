@@ -426,10 +426,10 @@ textarea.text-input { resize: vertical; min-height: 110px; }
 .nb-doc { padding-block: var(--space-5) var(--space-6); max-width: 900px; }
 .nb-section { padding-block: var(--space-4); }
 .nb-section-alt { background: var(--surface); border-radius: var(--radius-lg); padding: var(--space-4); }
-.nb-prose { max-width: 68ch; }
+.nb-prose { max-width: 60ch; }
 /* Page introductions sit wider than prose on purpose; this keeps their measure
    readable (45-90 characters a line) without narrowing the rest of the page. */
-.nb-page-lede { max-width: 72ch; }
+.nb-page-lede { max-width: 60ch; }
 .nb-prose h2 { font-family: var(--font-display); font-size: 1.55rem; line-height: 1.25; margin: 0 0 var(--space-2); }
 .nb-prose h3 { font-family: var(--font-display); font-size: 1.2rem; margin: var(--space-3) 0 var(--space-1); }
 .nb-prose p { margin: 0 0 var(--space-2); }
@@ -439,7 +439,14 @@ textarea.text-input { resize: vertical; min-height: 110px; }
 .nb-hint { font-size: 0.9rem; color: var(--text-muted); margin: var(--space-1) 0 0; }
 
 /* ---- hero + tool ---- */
-.nb-hero { padding-block: var(--space-4) var(--space-5); }
+.nb-hero { padding-block: var(--space-4) var(--space-5); display: flex; flex-direction: column; }
+/* First screen: title, then the tool, then the lede and the updated note —
+   the explanation reads under the tool at every width, so the start button
+   fits the first screen. */
+.nb-hero .nb-hero-title { order: 1; }
+.nb-hero .nb-tool-wrap { order: 2; }
+.nb-hero .nb-hero-lede { order: 3; margin-top: var(--space-3); margin-bottom: 0; }
+.nb-hero .nb-updated { order: 4; margin-top: var(--space-2); }
 .nb-hero-title {
   font-family: var(--font-display);
   font-size: clamp(2rem, 4.5vw, 3.1rem);
@@ -601,8 +608,8 @@ textarea.text-input { resize: vertical; min-height: 110px; }
 .nb-table th { white-space: nowrap; }
 /* Trust lines beside the plans: refund/cancellation note and the real-results
    count read from GET /api/_site/stats (0 is shown honestly). */
-.nb-plan-trust { font-size: 0.92rem; color: var(--text-muted); margin-top: 14px; max-width: 80ch; }
-.nb-plan-stats { font-size: 0.92rem; margin-top: 6px; }
+.nb-plan-trust { font-size: 0.92rem; color: var(--text-muted); margin-top: var(--space-3); max-width: 80ch; }
+.nb-plan-stats { font-size: 0.92rem; margin-top: var(--space-2); }
 
 /* ---- FAQ / docs / contact ---- */
 .nb-faq { max-width: 72ch; display: flex; flex-direction: column; gap: var(--space-2); }
