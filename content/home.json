@@ -2,7 +2,7 @@
   "title": "Nano Banana: Free AI Image Generator & Editor",
   "description": "Create and edit images with the Nano Banana model, free. One image a day without an account, 30 a month when you sign in. Generate from text or edit any photo by instruction.",
   "h1": "Nano Banana: Free AI Image Generator & Editor",
-  "heroText": "Nano Banana turns a sentence into a finished picture. Type what you want, and the Nano Banana model draws it; paste in a photo and describe a change, and it edits that photo for you. Your first image is free with no account at all — one image a day, right on this page. Sign in with Google when you want more and you get 30 image generations a month, still free. Generation runs on our server, so there is nothing to install: write the prompt, press generate, and the finished image appears here a few seconds later.",
+  "heroText": "Nano Banana turns a sentence into a finished picture. Type what you want, and the Nano Banana model draws it; paste in a photo and describe a change, and it edits that photo for you. Your first image each day is free with no account, right on this page. Generation runs on our server, so there is nothing to install: write the prompt, press generate, and the finished image appears a few seconds later.",
   "updatedAt": "2026-12-09",
   "ctas": [
     {
@@ -43,25 +43,6 @@
       }
     },
     {
-      "id": "pro-model",
-      "title": "Nano Banana Pro and Nano Banana 3",
-      "body": "Nano Banana is not one frozen model: Google keeps releasing newer versions, and the two names people search for now are Nano Banana Pro and Nano Banana 3. Both are newer steps of the same Gemini image family that this tool is built on — better at the same two jobs: drawing from a description and editing a photo by instruction.",
-      "items": [
-        {
-          "title": "What Nano Banana Pro and Nano Banana 3 are",
-          "body": "They are the newer generations of Google's Nano Banana image model. \"Pro\" is the higher-capability variant used on paid plans here, and \"Nano Banana 3\" is the community's name for the latest model step. Everything the base model does, they do further: longer prompts followed, more consistent results."
-        },
-        {
-          "title": "What is better than the older model",
-          "body": "Two things stand out. Text inside images comes out clearer and correctly spelled more often, so posters, ads and mockups need fewer retries. And edits are steadier: change one thing in a photo and the rest — faces, backgrounds, lighting — stays where you left it."
-        },
-        {
-          "title": "What is better on reference images",
-          "body": "Results with an uploaded reference are steadier across several images than on the base model. See [What this tool does](#hero) for what a reference image does."
-        }
-      ]
-    },
-    {
       "id": "capabilities",
       "title": "What free gets you",
       "body": "You can try the full tool before any payment. Here is exactly where the free path ends and what the paid plans add. This page was last updated on 2026-12-09.",
@@ -90,6 +71,10 @@
     {
       "question": "What model does Nano Banana use?",
       "answer": "Google's Nano Banana image model, part of the Gemini family. Google describes its capabilities — text-to-image generation, mask-based editing, subject consistency and legible text rendering — on the official [Google DeepMind model page](https://deepmind.google/models/gemini/image/). Paid plans on this site use the Nano Banana Pro variant, which supports output up to 4K resolution."
+    },
+    {
+      "question": "What are Nano Banana Pro and Nano Banana 3?",
+      "answer": "Names for the newer steps of the same Gemini image family this tool runs on: \"Pro\" is the higher-capability variant on [paid plans](/pricing/), \"Nano Banana 3\" the community's name for the latest one. They are better at the same two jobs — text inside images comes out clearer, and edits keep the rest of the photo steadier."
     },
     {
       "question": "Do I need an account to try it?",
