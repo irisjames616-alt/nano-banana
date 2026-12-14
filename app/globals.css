@@ -569,6 +569,10 @@ textarea.text-input { resize: vertical; min-height: 110px; }
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   list-style: none; padding: 0; margin: 0;
 }
+/* Reading cards (paragraph copy, e.g. the home page's "What free gets you")
+   must read at 45-90 characters a line: two wide columns at desktop, one on
+   small screens. Plan/pack grids keep their own tighter side-by-side layout. */
+.nb-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); }
 .nb-card, .nb-plan {
   background: var(--surface); border: 1.5px solid var(--line-strong);
   border-radius: var(--radius-lg); padding: var(--space-3);
