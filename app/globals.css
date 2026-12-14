@@ -573,6 +573,11 @@ textarea.text-input { resize: vertical; min-height: 110px; }
    must read at 45-90 characters a line: two wide columns at desktop, one on
    small screens. Plan/pack grids keep their own tighter side-by-side layout. */
 .nb-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); }
+/* Plan and pack cards carry reading copy too — plan notes, the "30 image
+   generations a month" bodies and feature bullets. Three-across leaves that
+   text under 45 characters a line, so at desktop they go two wide columns
+   (one on small screens, same as .nb-cards above). */
+.nb-plans, .nb-packs { grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); }
 .nb-card, .nb-plan {
   background: var(--surface); border: 1.5px solid var(--line-strong);
   border-radius: var(--radius-lg); padding: var(--space-3);
