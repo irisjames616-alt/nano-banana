@@ -110,18 +110,55 @@ export function cacheControlFor(pathname, status) {
   return (status === 200 || status === 304) && (pathname.startsWith("/_next/static/") || pathname.startsWith("/__shipsite/static/")) ? "public, max-age=31536000, immutable" : null;
 }
 
+// Stylesheet retention for the public ASSETS path (Shipsite public asset
+// maintenance v1). Next's hashed public CSS (/_next/static/css/ and
+// /__shipsite/static/, the recipe sheet included) is content-addressed, but a
+// stale deploy window or a partial propagation once served a 404 for a hash an
+// older cached page still linked, breaking the page's styling with no way
+// back. This helper keeps the exact bytes of each public hashed CSS response
+// in the edge Cache API and, in production only, restores that exact cached
+// copy when the origin answers 404 for one. Cache work rides ctx.waitUntil,
+// never the response path, and cache unavailability never blocks delivery.
+// Everything else (preview, other methods, query strings, authorized or range
+// requests, non-CSS assets) passes through untouched.
+async function retainedStyle(request, response, env, ctx) {
+  const url = new URL(request.url);
+  if (env.SHIPSITE_ENVIRONMENT !== "production" || request.method !== "GET" || url.search ||
+      request.headers.has("Authorization") || request.headers.has("Range") ||
+      !/^\/(?:_next\/static\/(?:chunks|css)|__shipsite\/static)\/(?:recipe\.)?[a-z0-9_-]{8,}\.css$/i.test(url.pathname)) return response;
+  try {
+    const cache = globalThis.caches?.default;
+    if (!cache) return response;
+    if (response.status === 404) {
+      const old = await cache.match(url.href);
+      if (old?.status === 200 && old.headers.get("X-Shipsite-Style") === "1" && /^text\/css\b/i.test(old.headers.get("Content-Type"))) return old;
+    }
+    if (ctx?.waitUntil && response.status === 200 && /^text\/css\b/i.test(response.headers.get("Content-Type")) &&
+        !response.headers.has("Set-Cookie") && !/private|no-store/i.test(response.headers.get("Cache-Control"))) {
+      const copy = new Response(response.clone().body, { headers: {
+        "Content-Type": "text/css; charset=utf-8", "Cache-Control": "public, max-age=2592000, immutable", "X-Shipsite-Style": "1",
+      } });
+      ctx.waitUntil(cache.put(url.href, copy).catch(() => {}));
+    }
+  } catch { /* Cache availability never blocks asset delivery. */ }
+  return response;
+}
+
 import { handleApi } from "./backend/api.mjs";
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
-    if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: {
+      Location: secureUrl, "Cache-Control": "public, max-age=3600",
+      ...(env.SHIPSITE_ENVIRONMENT !== "production" ? { "X-Robots-Tag": "noindex, nofollow" } : {}),
+    } });
     const { pathname } = new URL(request.url);
     if (pathname.startsWith("/api/")) {
       try { return await handleApi(request, env); }
       catch (e) { return new Response(JSON.stringify({ error: "internal", detail: String(e && e.message || e) }), { status: 500, headers: { "Content-Type": "application/json" } }); }
     }
-    const response = await env.ASSETS.fetch(request);
+    let response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);
@@ -158,6 +195,7 @@ export default {
       }
     }
     const status = permanentRedirectStatus(response.status);
+    if (env.SHIPSITE_ENVIRONMENT !== "production" && status !== response.status) headers.set("X-Robots-Tag", "noindex, nofollow");
     return new Response(response.body, { status, statusText: status === response.status ? response.statusText : "Permanent Redirect", headers });
   },
 };
