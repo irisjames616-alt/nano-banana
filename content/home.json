@@ -18,53 +18,72 @@
   ],
   "sections": [
     {
-      "id": "hero",
-      "title": "What this tool does",
       "body": "Nano Banana is an AI image editor and generator built on Google's Gemini image models. It does two jobs: it draws a new image from your description, and it changes an existing image the way you describe.",
-      "items": [
-        {
-          "title": "Generate from text",
-          "body": "Describe the picture you want — subject, style, mood, the words it should contain — and the model renders it. It handles legible text inside images, so posters and mockups come out with readable words."
-        },
-        {
-          "title": "Image to image editing",
-          "body": "Upload a photo and describe the edit: swap the background, recolor an object, fix a detail, change the outfit. The model keeps the parts of the picture you did not ask it to change."
-        },
-        {
-          "title": "Reference images",
-          "body": "Give it one or more photos to work from — a product, a character, a face — and it carries that subject into a new scene while keeping it recognizable."
-        }
-      ],
+      "id": "hero",
       "image": {
-        "src": "/images/slots/home-hero.png",
         "alt": "A generated poster-style image produced from a text prompt with the Nano Banana model",
         "credit": "Google DeepMind",
-        "sourceUrl": "https://deepmind.google/models/gemini/image/"
-      }
-    },
-    {
-      "id": "capabilities",
-      "title": "What free gets you",
-      "body": "You can try the full tool before any payment. Here is exactly where the free path ends and what the paid plans add. This page was last updated on 2026-12-09.",
+        "sourceUrl": "https://deepmind.google/models/gemini/image/",
+        "src": "/images/slots/home-hero.png"
+      },
       "items": [
         {
-          "title": "Free without an account",
-          "body": "One image generation a day, every day, no sign-up. The result appears on the page and you can download it; free downloads carry a small watermark."
+          "body": "Describe the picture you want — subject, style, mood, the words it should contain — and the model renders it. It handles legible text inside images, so posters and mockups come out with readable words.",
+          "title": "Generate from text"
         },
         {
-          "title": "Free with a Google sign-in",
-          "body": "30 image generations a month, replacing the daily one. Same tool, same model, more of it."
+          "body": "Upload a photo and describe the edit: swap the background, recolor an object, fix a detail, change the outfit. The model keeps the parts of the picture you did not ask it to change.",
+          "title": "Image to image editing"
         },
         {
-          "title": "Paid plans: Pro and Studio",
-          "body": "Pro is $9.99 a month and Studio is $29.99 a month. Both unlock the Nano Banana Pro model for generation and editing at up to 4K resolution and remove the watermark; Studio adds the largest monthly allowance for volume work. The full comparison is on the [pricing page](/pricing/)."
+          "body": "Give it one or more photos to work from — a product, a character, a face — and it carries that subject into a new scene while keeping it recognizable.",
+          "title": "Reference images"
         }
-      ]
+      ],
+      "title": "What this tool does"
     },
     {
+      "body": "You can try the full tool before any payment. Here is exactly where the free path ends and what the paid plans add. This page was last updated on 2026-12-09.",
+      "id": "capabilities",
+      "items": [
+        {
+          "body": "One image generation a day, every day, no sign-up. The result appears on the page and you can download it; free downloads carry a small watermark.",
+          "title": "Free without an account"
+        },
+        {
+          "body": "30 image generations a month, replacing the daily one. Same tool, same model, more of it.",
+          "title": "Free with a Google sign-in"
+        },
+        {
+          "body": "Pro is $9.99 a month and Studio is $29.99 a month. Both unlock the Nano Banana Pro model for generation and editing at up to 4K resolution and remove the watermark; Studio adds the largest monthly allowance for volume work. The full comparison is on the [pricing page](/pricing/).",
+          "title": "Paid plans: Pro and Studio"
+        }
+      ],
+      "title": "What free gets you"
+    },
+    {
+      "body": "Which Nano Banana version you are using here, and when it last changed — kept current so you can go straight back to the editor and try it.",
+      "id": "model-updates",
+      "items": [
+        {
+          "body": "Paid plans on this site run on Nano Banana Pro, Google's upgraded image model built on Gemini 3 Pro. Google introduced it on November 20, 2025, with richer detail, better text rendering and up to 4K output. Details are on Google's [official announcement](https://blog.google/technology/ai/nano-banana-pro/).",
+          "title": "Current model"
+        },
+        {
+          "body": "Google issued a model update to Nano Banana Pro in December 2025, improving quality and performance and moving to a newer stable model identifier. You can check the [model update changelog](https://developers.googleblog.com/en/nano-banana-pro-model-update/) and the current [Gemini image model list](https://cloud.google.com/vertex-ai/generative-ai/docs/models/gemini-image-models). When Google ships the next change, this section is updated to say so.",
+          "title": "Latest update"
+        },
+        {
+          "body": "Open the editor at the top of this page, type a prompt, and you are using the current model. The free daily image uses the standard Nano Banana model; Pro and Studio plans use Nano Banana Pro at up to 4K.",
+          "title": "Try it yourself"
+        }
+      ],
+      "title": "Model version and updates"
+    },
+    {
+      "body": "The short answers, in plain words.",
       "id": "faq",
-      "title": "Questions people ask",
-      "body": "The short answers, in plain words."
+      "title": "Questions people ask"
     }
   ],
   "faq": [
