@@ -3,6 +3,7 @@
   "description": "Write to Nano Banana through the message form: a result that looks wrong, a feature or paid-plan question, or a privacy request. Say what to include for a fast answer.",
   "h1": "Contact Nano Banana",
   "heroText": "Nano Banana is an independent image-generation site run by its owner, not by Google. The message form below is the way to reach them: every message lands in the site's own inbox and gets read. Tell us what you needed and what happened, and you will hear back personally.",
+  "updatedAt": "2026-12-12",
   "ctas": [
     {
       "label": "See the pricing page",
