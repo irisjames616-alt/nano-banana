@@ -77,7 +77,7 @@
       "body": "One entry per version note, newest first. We review this page every 14 days and update the log whenever the editor switches model versions. Last reviewed: 9 December 2025.",
       "items": [
         {
-          "title": "Nano Banana Pro (gemini-3-pro-image) — live 20 November 2025",
+          "title": "Nano Banana Pro — the current editor version",
           "body": "The editor moved from the original Nano Banana model to Nano Banana Pro. Reliable text rendering, more faithful edits, output up to 4K on paid plans and better handling of detailed prompts. Free-tier base output remains on the original model."
         },
         {

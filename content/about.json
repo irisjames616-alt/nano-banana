@@ -18,7 +18,7 @@
     {
       "id": "what-it-is",
       "title": "What this is",
-      "body": "One model, one editor. Nano Banana is a web-based image editor built around a single AI model, so there are no model pickers, no credit-conversion tables to learn and nothing to install. Everything happens in the browser tab you already have open."
+      "body": "One model, one editor. Nano Banana is a web-based image editor built around [a single AI model](https://blog.google/technology/google-deepmind/nano-banana-ai-image-editing/), the image editor Google announced in August 2025, so there are no model pickers, no credit-conversion tables to learn and nothing to install. Everything happens in the browser tab you already have open."
     },
     {
       "id": "about-the-site",
@@ -43,7 +43,7 @@
     {
       "id": "honesty",
       "title": "The honesty behind it",
-      "body": "AI-generated output is disclosed as exactly that, wherever it appears, and where a watermark applies we say so rather than hiding it. For clarity on another point: this site is not affiliated with Google. We build on the Nano Banana model because it is good; we make no claim to be its maker."
+      "body": "AI-generated output is disclosed as exactly that, wherever it appears, and where a [watermark applies](https://deepmind.google/technologies/synthid/) we say so rather than hiding it. For clarity on another point: this site is not affiliated with Google. We build on the Nano Banana model because it is good; we make no claim to be its maker."
     },
     {
       "id": "where-its-going",
