@@ -1,5 +1,6 @@
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { CopyBody } from "./CopyBody";
+import { SectionTable } from "./SectionTable";
 import type { NativeRouteProps } from "./registry";
 
 /** Terms — legal page: the approved policy, plainly set, in one reading column. */
@@ -16,6 +17,7 @@ export function TermsPage({ content, config, route }: NativeRouteProps) {
             <section key={section.id} className="nb-section" id={section.id}>
               <h2>{section.title}</h2>
               <CopyBody text={section.body} />
+              <SectionTable table={section.table ?? null} />
               {"items" in section && section.items ? (
                 <ul>
                   {section.items.map((item, i) => (

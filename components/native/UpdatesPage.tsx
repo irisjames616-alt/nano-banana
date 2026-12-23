@@ -1,5 +1,6 @@
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { CopyBody } from "./CopyBody";
+import { SectionTable } from "./SectionTable";
 import type { NativeRouteProps } from "./registry";
 
 /**
@@ -37,6 +38,7 @@ export function UpdatesPage({ content, config, route }: NativeRouteProps) {
             <section key={section.id} className="nb-section" id={section.id}>
               <h2>{section.title}</h2>
               {section.body ? <CopyBody text={section.body} /> : null}
+              <SectionTable table={section.table ?? null} />
               {"items" in section && section.items ? (
                 <ul className="nb-doc-items">
                   {section.items.map((item, i) => (

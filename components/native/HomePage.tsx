@@ -2,6 +2,7 @@ import type { NativeRouteProps } from "./registry";
 import type { PageContent } from "@/lib/content";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { CopyBody } from "./CopyBody";
+import { SectionTable } from "./SectionTable";
 import { uiStringsFor, imageEditorStrings } from "@/lib/ui-strings";
 import { ImageEditorTool } from "./ImageEditorTool";
 import { BrandedFigure } from "./BrandedFigure";
@@ -76,6 +77,7 @@ export function HomePage({ content, config }: NativeRouteProps) {
               <div className="nb-prose">
                 <CopyBody text={section.body} />
               </div>
+              <SectionTable table={section.table ?? null} />
               {section.items?.length ? (
                 <div className="nb-cards">
                   {section.items.map((item) => (

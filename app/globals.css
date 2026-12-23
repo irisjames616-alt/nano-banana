@@ -25,6 +25,8 @@
   --space-4: 1.75rem;
   --space-5: 2.75rem;
   --space-6: 4.5rem;
+  /* One vertical rhythm for every section on every page. */
+  --space-section: 1.75rem;
   --font-display: "Gabarito", "Hanken Grotesk", sans-serif;
   --font-text: "Hanken Grotesk", sans-serif;
   --measure: 82ch;
@@ -423,9 +425,9 @@ textarea.text-input { resize: vertical; min-height: 110px; }
   padding-inline: clamp(20px, 4vw, 32px);
   box-sizing: border-box;
 }
-.nb-doc { padding-block: var(--space-5) var(--space-6); max-width: 68ch; }
-.nb-section { padding-block: var(--space-4); }
-.nb-section-alt { background: var(--surface); border-radius: var(--radius-lg); padding: var(--space-4); }
+.nb-doc { padding-block: var(--space-5) var(--space-6); max-width: 52ch; }
+.nb-section { padding-block: var(--space-section); }
+.nb-section-alt { background: var(--surface); border-radius: var(--radius-lg); padding: var(--space-section); }
 .nb-prose { max-width: 60ch; }
 /* Page introductions sit wider than prose on purpose; this keeps their measure
    readable (45-90 characters a line) without narrowing the rest of the page. */
@@ -456,7 +458,7 @@ textarea.text-input { resize: vertical; min-height: 110px; }
   max-width: 24ch;
   text-wrap: balance;
 }
-.nb-hero-lede { max-width: 62ch; font-size: 1.05rem; margin: 0 0 var(--space-4); color: var(--text); }
+.nb-hero-lede { max-width: 60ch; font-size: 1.05rem; margin: 0 0 var(--space-4); color: var(--text); }
 .nb-tool-wrap, #tool { scroll-margin-top: 90px; }
 .nb-tool {
   background: var(--surface);
@@ -617,7 +619,7 @@ textarea.text-input { resize: vertical; min-height: 110px; }
 .nb-table th { white-space: nowrap; }
 /* Trust lines beside the plans: refund/cancellation note and the real-results
    count read from GET /api/_site/stats (0 is shown honestly). */
-.nb-plan-trust { font-size: 0.92rem; color: var(--text-muted); margin-top: var(--space-3); margin-bottom: var(--space-3); max-width: 80ch; }
+.nb-plan-trust { font-size: 0.92rem; color: var(--text-muted); margin-top: var(--space-3); margin-bottom: var(--space-3); max-width: 60ch; }
 .nb-more-options { margin: var(--space-2) 0 var(--space-3); }
 .nb-more-options summary { cursor: pointer; color: var(--text-muted); font-size: 0.9rem; padding: var(--space-1) 0; }
 .nb-more-options[open] summary { margin-bottom: var(--space-2); }
@@ -625,7 +627,7 @@ textarea.text-input { resize: vertical; min-height: 110px; }
 .nb-plan-stats { font-size: 0.92rem; margin-top: var(--space-2); }
 
 /* ---- FAQ / docs / contact ---- */
-.nb-faq { max-width: 72ch; display: flex; flex-direction: column; gap: var(--space-2); }
+.nb-faq { max-width: 60ch; display: flex; flex-direction: column; gap: var(--space-2); }
 /* One FAQ look on every page: the card style applies however a page nests its
    Q&A — a wrapper div with plain details (home), details carrying the class
    themselves (doc pages) or the pricing page's nb-faq-item. */
@@ -651,7 +653,7 @@ details.nb-faq > div, details.nb-faq > p { padding: 0 16px 14px; margin: 0; }
 .nb-media-figure img { display: block; width: 100%; height: auto; background: #fff; }
 .nb-media-figure figcaption { font-size: 0.9rem; color: var(--text-muted); padding-top: 6px; }
 .nb-pricing-plans-h, .nb-pricing-faq-h { font-family: var(--font-display); font-size: 1.5rem; margin: var(--space-4) 0 var(--space-2); }
-.nb-closing { padding-block: var(--space-5); }
+.nb-closing { padding-block: var(--space-section); }
 .nb-contact-form { display: flex; flex-direction: column; gap: var(--space-3); max-width: 560px; }
 .nb-contact-form textarea { min-height: 140px; }
 .nb-contact-status { min-height: 1.4em; font-size: 0.95rem; margin: 0; }
@@ -662,7 +664,7 @@ details.nb-faq > div, details.nb-faq > p { padding: 0 16px 14px; margin: 0; }
 .nb-brand-link { text-decoration: none; }
 .nb-brand-word { font-size: 1.15rem; }
 .nb-brand-img { display: block; }
-.nb-footer-note { font-size: 0.88rem; color: var(--text-muted); }
+.nb-footer-note { font-size: 0.88rem; color: var(--text-muted); max-width: 60ch; }
 .nb-visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
 /* ---- phone ---- */
@@ -709,7 +711,7 @@ details.nb-faq > div, details.nb-faq > p { padding: 0 16px 14px; margin: 0; }
 }
 .nb-skip:focus { transform: translateY(0); }
 
-.nb-updated { margin-top: 8px; font-size: 0.85rem; color: var(--text-muted); }
+.nb-updated { margin-top: 8px; font-size: 0.85rem; color: var(--text-muted); max-width: 60ch; }
 .nb-updated time { font-variant-numeric: tabular-nums; }
 
 .nb-doc-items { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
