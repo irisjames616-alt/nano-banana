@@ -223,6 +223,17 @@
       "navLabel": "About",
       "lastModified": "2026-12-12",
       "canonical": "/about/"
+    },
+    {
+      "path": "/updates/",
+      "contentKey": "updates",
+      "role": "guide",
+      "title": "Nano Banana Model Updates — Current Version & Change Log",
+      "description": "Which Nano Banana model version this site runs today, when it went live, what changed in the latest release, and how updates reach the editor without a reinstall.",
+      "index": true,
+      "navLabel": "Updates",
+      "lastModified": "2026-12-23",
+      "canonical": "/updates/"
     }
   ],
   "nav": [
@@ -233,6 +244,10 @@
     {
       "label": "Pricing",
       "href": "/pricing/"
+    },
+    {
+      "label": "Updates",
+      "href": "/updates/"
     },
     {
       "label": "About",
