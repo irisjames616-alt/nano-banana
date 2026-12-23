@@ -228,7 +228,7 @@
       "path": "/updates/",
       "contentKey": "updates",
       "role": "guide",
-      "title": "Nano Banana Model Updates — Current Version & Change Log",
+      "title": "Nano Banana New Model Release — Current Version & Change Log",
       "description": "Which Nano Banana model version this site runs today, when it went live, what changed in the latest release, and how updates reach the editor without a reinstall.",
       "index": true,
       "navLabel": "Updates",
