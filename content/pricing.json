@@ -46,6 +46,16 @@
       "id": "plans",
       "title": "Plans",
       "body": "Pick by volume, not by features: every paid plan runs the same editor, the Nano Banana Pro model and up to 4K resolution. Wondering which model version the editor runs, and what each update changed? See [Nano Banana model updates](/updates/).",
+      "table": {
+        "caption": "How much volume each plan is sized for.",
+        "columns": ["Plan", "Monthly volume", "Fits"],
+        "rows": [
+          { "cells": ["Free", "1 generation a day without an account; 30 a month signed in", "Trying the editor out"] },
+          { "cells": ["Pro", "Sized for steady personal use", "Regular monthly projects"] },
+          { "cells": ["Studio", "The largest monthly volume", "Heavy daily use"] },
+          { "cells": ["Credit packs", "One-time credits that do not expire", "Bursts and one-off projects"] }
+        ]
+      },
       "items": [
         {
           "title": "Free",

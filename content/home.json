@@ -40,6 +40,15 @@
           "title": "Reference images"
         }
       ],
+      "table": {
+        "caption": "The three jobs the editor does, at a glance.",
+        "columns": ["Job", "You give", "You get"],
+        "rows": [
+          { "cells": ["Generate from text", "A description: subject, style, mood, words", "A new image with legible text inside it"] },
+          { "cells": ["Image to image", "A photo plus the edit to make", "The photo changed only where you asked"] },
+          { "cells": ["Reference images", "One or more photos of the subject", "That subject in a new scene, kept recognizable"] }
+        ]
+      },
       "title": "What this tool does"
     },
     {

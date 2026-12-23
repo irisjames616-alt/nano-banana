@@ -1,5 +1,6 @@
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { CopyBody } from "./CopyBody";
+import { SectionTable } from "./SectionTable";
 import { ContactForm } from "./ContactForm";
 import { BrandedFigure } from "./BrandedFigure";
 import type { NativeRouteProps } from "./registry";
@@ -28,6 +29,7 @@ export function ContactPage({ content, config, route }: NativeRouteProps) {
             <section key={section.id} className="nb-section" id={section.id}>
               <h2>{section.title}</h2>
               <CopyBody text={section.body} />
+              <SectionTable table={section.table ?? null} />
               {(section.items ?? []).length ? (
                 <ul className="nb-doc-items">
                   {section.items!.map((item) => (
