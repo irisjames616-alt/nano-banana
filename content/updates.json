@@ -1,0 +1,119 @@
+{
+  "title": "Nano Banana Model Updates — Current Version & Change Log",
+  "description": "Which Nano Banana version the editor runs today, when it went live, what changed in the latest update, and how updates reach you with nothing to reinstall.",
+  "h1": "Nano Banana model updates",
+  "heroText": "This page answers one question: which Nano Banana model is behind the editor you are using right now. The current version is Nano Banana Pro (gemini-3-pro-image), live here since 20 November 2025. Because the editor is a web tool, every update reaches you automatically — the next image you generate always comes from the current version, with nothing to reinstall or re-download.",
+  "ctas": [
+    {
+      "label": "Open the editor",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See what it costs",
+      "href": "/pricing/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "current-version",
+      "title": "The current version",
+      "body": "The editor on this site runs Nano Banana Pro (gemini-3-pro-image), which went live on this site on 20 November 2025. Before that, every generation here came from the original Nano Banana model (gemini-2.5-flash-image), which remains the model behind the free tier's base output. Both versions run through the same editor interface, so nothing about how you work changes between them — only the model behind the button does. If you want to see what the current version does before spending anything, the home page lets you try the effect without signing up first."
+    },
+    {
+      "id": "what-changed",
+      "title": "What changed in the latest update",
+      "body": "Model updates sound abstract until you are the one typing a prompt. Here is what the move from the original Nano Banana to Nano Banana Pro actually means when you generate or edit an image:",
+      "items": [
+        {
+          "title": "Text inside images became reliable",
+          "body": "The most visible change. Signs, labels, captions and product names that the base model often garbled now render correctly most of the time. If you have ever had a poster come back with unreadable lettering, that is the failure the Pro version was built to fix."
+        },
+        {
+          "title": "Edits hold detail better",
+          "body": "When you ask the editor to change one part of an image — a background, an object, a color — the Pro version preserves the rest of the picture more faithfully. Fewer edits silently reshape faces, hands or layout you did not ask it to touch."
+        },
+        {
+          "title": "Higher-resolution output",
+          "body": "The Pro model supports output up to 4K on paid plans, where the base model tops out at 1K. The pricing page shows which plans unlock the higher resolution — you do not need to do anything differently in the editor; the option appears when your plan carries it."
+        },
+        {
+          "title": "More prompt headroom",
+          "body": "Detailed instructions — multiple objects, a described layout, a specific style — hold together better. You can write a longer, more specific prompt without the model dropping half of it."
+        }
+      ]
+    },
+    {
+      "id": "how-updates-reach-you",
+      "title": "How updates reach you",
+      "body": "Nothing to install, nothing to update, nothing to opt into. The editor runs in your browser and always calls the current model version on our side. When Google releases a new Nano Banana model and we switch the editor to it, the change is live for every visitor on their very next generation — the button, the interface and your credits behave exactly as before. The only trace of an update is that your results look different, usually better, and this page's change log gains a new entry. If you keep this page bookmarked, it is the single place to check what produced your images at any point in time."
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example, input to checked output",
+      "body": "Here is a full pass through the editor using the current model, so you can see what a typical generation looks like end to end — and where a model version actually matters.",
+      "items": [
+        {
+          "title": "1. The input",
+          "body": "A blogger needs a header image: a flat-lay of coffee, a notebook and reading glasses on a wooden desk, with the words \"Morning Notes\" readable on the notebook. On the base model this text was the risky part; on Pro it is exactly the kind of request Pro handles well."
+        },
+        {
+          "title": "2. The generation",
+          "body": "They paste the description into the editor and generate. One credit is used. The result comes back in seconds, and on a paid plan they can pull it at up to 4K for a crisp header."
+        },
+        {
+          "title": "3. The edit",
+          "body": "The composition is right but they want the notebook closed instead of open. They type that single change as a follow-up. This is where the Pro version's strength shows: the coffee cup, the glasses and the lighting stay as they were, and only the notebook changes."
+        },
+        {
+          "title": "4. The check",
+          "body": "Before exporting, they read the text in the image — \"Morning Notes\" renders correctly, letter by letter. The version behind the result is the one named at the top of this page; the section below explains how to confirm that if a result ever surprises them."
+        }
+      ]
+    },
+    {
+      "id": "change-log",
+      "title": "Release log",
+      "body": "One entry per version note, newest first. We review this page every 14 days and update the log whenever the editor switches model versions. Last reviewed: 9 December 2025.",
+      "items": [
+        {
+          "title": "Nano Banana Pro (gemini-3-pro-image) — live 20 November 2025",
+          "body": "The editor moved from the original Nano Banana model to Nano Banana Pro. Reliable text rendering, more faithful edits, output up to 4K on paid plans and better handling of detailed prompts. Free-tier base output remains on the original model."
+        },
+        {
+          "title": "Original Nano Banana (gemini-2.5-flash-image) — launch version",
+          "body": "The model the editor launched with, and still the model behind the free tier's base output. Fast generation and editing at up to 1K resolution."
+        }
+      ]
+    },
+    {
+      "id": "check-and-report",
+      "title": "How to check which version made a result — and what to do if something looks wrong",
+      "body": "If an image comes out differently from what you expected, two things help: knowing which version produced it, and telling us. Here is how to do both.",
+      "items": [
+        {
+          "title": "Check the version",
+          "body": "This page is the record: the version named at the top is what the editor runs now, and the release log above dates every past switch. If you generated an image on a known date, the log entry covering that date is the model behind it — no digging through settings required."
+        },
+        {
+          "title": "Report an unexpected result",
+          "body": "If a result changed character after an update — edits that used to hold detail now drifting, or text that used to render cleanly now failing — tell us through the contact page. Describe the prompt, roughly when you generated, and what changed. Reports like that are how we catch a bad version switch early, and every one gets read."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need to do anything when a new model version goes live?",
+      "answer": "No. The editor is a web tool that always runs the current model on our side. Your next generation simply comes from the new version — no reinstall, no update prompt, no setting to change."
+    },
+    {
+      "question": "Is the newest version always the one my plan uses?",
+      "answer": "Every plan runs the same current model in the same editor. The version behind your results does not depend on what you pay; plans differ in volume, resolution and watermark, which the pricing page lays out."
+    },
+    {
+      "question": "How often does this page change?",
+      "answer": "We review it every 14 days and add a release-log entry whenever the editor switches model versions, so the version at the top and the log below are always the current truth."
+    }
+  ]
+}
