@@ -13,6 +13,18 @@ export function TermsPage({ content, config, route }: NativeRouteProps) {
         <div className="nb-container nb-doc">
           <h1>{content.title}</h1>
           <CopyBody text={content.heroText} className="nb-hero-lede" />
+          {content.updatedAt ? (
+            <p className="nb-updated">
+              Last updated:{" "}
+              <time dateTime={content.updatedAt}>
+                {new Date(`${content.updatedAt}T00:00:00`).toLocaleDateString("en-GB", {
+                  day: "numeric",
+                  month: "long",
+                  year: "numeric",
+                })}
+              </time>
+            </p>
+          ) : null}
           {sections.map((section) => (
             <section key={section.id} className="nb-section" id={section.id}>
               <h2>{section.title}</h2>

@@ -18,7 +18,7 @@
   ],
   "sections": [
     {
-      "body": "Nano Banana is an AI image editor and generator built on Google's Gemini image models. It does two jobs: it draws a new image from your description, and it changes an existing image the way you describe.",
+      "body": "Nano Banana is an AI image editor and generator built on Google's Gemini image models, as documented in [Google's Gemini image generation guide](https://ai.google.dev/gemini-api/docs/image-generation). It does two jobs: it draws a new image from your description, and it changes an existing image the way you describe.",
       "id": "hero",
       "image": {
         "alt": "A generated poster-style image produced from a text prompt with the Nano Banana model",

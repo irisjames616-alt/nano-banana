@@ -4,6 +4,7 @@
   "h1": "Nano Banana Terms of Service",
   "heroText": "These terms set out how Nano Banana works and what you agree to by using it. The short version: generate and edit images honestly, use only images you have the right to use, and treat the allowance and paid plans as they are described on the pricing page.",
   "ctas": [],
+  "updatedAt": "2026-12-09",
   "sections": [
     {
       "id": "how-it-works",
@@ -35,6 +36,7 @@
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Nano Banana Terms of Service",
+    "dateModified": "2026-12-09",
     "publisher": {
       "@type": "Organization",
       "name": "Nano Banana"
