@@ -425,10 +425,10 @@ textarea.text-input { resize: vertical; min-height: 110px; }
   padding-inline: clamp(20px, 4vw, 32px);
   box-sizing: border-box;
 }
-.nb-doc { padding-block: var(--space-5) var(--space-6); max-width: 52ch; }
+.nb-doc { padding-block: var(--space-5) var(--space-6); max-width: 80ch; }
 .nb-section { padding-block: var(--space-section); }
 .nb-section-alt { background: var(--surface); border-radius: var(--radius-lg); padding: var(--space-section); }
-.nb-prose { max-width: 60ch; }
+.nb-prose { max-width: 80ch; }
 /* Page introductions sit wider than prose on purpose; this keeps their measure
    readable (45-90 characters a line) without narrowing the rest of the page. */
 .nb-page-lede { max-width: 60ch; }

@@ -18,12 +18,30 @@
     {
       "id": "current-version",
       "title": "The current version",
-      "body": "The editor on this site runs Nano Banana Pro (gemini-3-pro-image), which went live on this site on 20 November 2025. Before that, every generation here came from the original Nano Banana model (gemini-2.5-flash-image), which remains the model behind the free tier's base output. Both versions run through the same editor interface, so nothing about how you work changes between them — only the model behind the button does. If you want to see what the current version does before spending anything, the home page lets you try the effect without signing up first."
+      "body": "The editor on this site runs Nano Banana Pro (gemini-3-pro-image), which went live on this site on 20 November 2025. Before that, every generation here came from the original Nano Banana model (gemini-2.5-flash-image), which remains the model behind the free tier's base output. Both versions run through the same editor interface, so nothing about how you work changes between them — only the model behind the button does. If you want to see what the current version does before spending anything, the home page lets you try the effect without signing up first.",
+      "table": {
+        "caption": "The two Nano Banana versions this editor has run",
+        "columns": ["Model", "Model ID", "Live here since", "Max output", "Text in images"],
+        "rows": [
+          { "cells": ["Nano Banana Pro", "gemini-3-pro-image", "20 November 2025", "Up to 4K on paid plans", "Reliable most of the time"] },
+          { "cells": ["Original Nano Banana (launch version)", "gemini-2.5-flash-image", "Site launch", "Up to 1K", "Often garbled"] }
+        ]
+      }
     },
     {
       "id": "what-changed",
       "title": "What changed in the latest update",
       "body": "Model updates sound abstract until you are the one typing a prompt. Here is what the move from the original Nano Banana to Nano Banana Pro actually means when you generate or edit an image:",
+      "table": {
+        "caption": "What changed, measured the way you would notice it",
+        "columns": ["What changes", "Original Nano Banana", "Nano Banana Pro"],
+        "rows": [
+          { "cells": ["Text inside images", "Often garbled", "Correct most of the time"] },
+          { "cells": ["Edit fidelity", "Sometimes reshapes untouched areas", "Preserves more of the picture"] },
+          { "cells": ["Max output resolution", "1K", "Up to 4K on paid plans"] },
+          { "cells": ["Long, detailed prompts", "Half the instruction drops", "Holds together better"] }
+        ]
+      },
       "items": [
         {
           "title": "Text inside images became reliable",
@@ -46,7 +64,7 @@
     {
       "id": "how-updates-reach-you",
       "title": "How updates reach you",
-      "body": "Nothing to install, nothing to update, nothing to opt into. The editor runs in your browser and always calls the current model version on our side. When Google releases a new Nano Banana model and we switch the editor to it, the change is live for every visitor on their very next generation — the button, the interface and your credits behave exactly as before. The only trace of an update is that your results look different, usually better, and this page's change log gains a new entry. If you keep this page bookmarked, it is the single place to check what produced your images at any point in time."
+      "body": "Nothing to install, nothing to update, nothing to opt into. The editor runs in your browser and always calls the current model version on our side. When Google releases a new Nano Banana model and we switch the editor to it, the change is live for every visitor on their very next generation — the button, the interface and your credits behave exactly as before. The only trace of an update is that your results look different, usually better, and this page's change log gains a new entry. A Nano Banana new model release never asks anything of you in return: your saved prompts and settings stay as they are, and the improvements simply show up in the next image you would have generated anyway. If you keep this page bookmarked, it is the single place to check what produced your images at any point in time."
     },
     {
       "id": "worked-example",
@@ -78,11 +96,11 @@
       "items": [
         {
           "title": "Nano Banana Pro — the current editor version",
-          "body": "The editor moved from the original Nano Banana model to Nano Banana Pro. Reliable text rendering, more faithful edits, output up to 4K on paid plans and better handling of detailed prompts. Free-tier base output remains on the original model."
+          "body": "The editor moved from the original Nano Banana model to Nano Banana Pro. Reliable text rendering, more faithful edits, output up to 4K on paid plans and better handling of detailed prompts."
         },
         {
           "title": "Original Nano Banana (gemini-2.5-flash-image) — launch version",
-          "body": "The model the editor launched with, and still the model behind the free tier's base output. Fast generation and editing at up to 1K resolution."
+          "body": "The model the editor launched with. Fast generation and editing at up to 1K resolution."
         }
       ]
     },
