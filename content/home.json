@@ -71,20 +71,11 @@
       "title": "What free gets you"
     },
     {
-      "body": "Which Nano Banana version you are using here, and when it last changed — kept current so you can go straight back to the editor and try it.",
       "id": "model-updates",
       "items": [
         {
-          "body": "Paid plans on this site run on Nano Banana Pro, Google's upgraded image model built on Gemini 3 Pro. Google introduced it on November 20, 2025, with richer detail, better text rendering and up to 4K output. Details are on Google's [official announcement](https://blog.google/technology/ai/nano-banana-pro/).",
-          "title": "Current model"
-        },
-        {
-          "body": "Google issued a model update to Nano Banana Pro in December 2025, improving quality and performance and moving to a newer stable model identifier. You can check the [model update changelog](https://developers.googleblog.com/en/nano-banana-pro-model-update/) and the current [Gemini image model list](https://cloud.google.com/vertex-ai/generative-ai/docs/models/gemini-image-models). When Google ships the next change, this section is updated to say so.",
-          "title": "Latest update"
-        },
-        {
-          "body": "Open the editor at the top of this page, type a prompt, and you are using the current model. The free daily image uses the standard Nano Banana model; Pro and Studio plans use Nano Banana Pro at up to 4K.",
-          "title": "Try it yourself"
+          "body": "The editor on this page runs the current Nano Banana model; paid plans run on Nano Banana Pro. See [model updates](/updates/) for version details and the change log.",
+          "title": "Model version and updates"
         }
       ],
       "title": "Model version and updates"
@@ -99,10 +90,6 @@
     {
       "question": "What model does Nano Banana use?",
       "answer": "Google's Nano Banana image model, part of the Gemini family. Google describes its capabilities — text-to-image generation, mask-based editing, subject consistency and legible text rendering — on the official [Google DeepMind model page](https://deepmind.google/models/gemini/image/). Paid plans on this site use the Nano Banana Pro variant, which supports output up to 4K resolution."
-    },
-    {
-      "question": "What are Nano Banana Pro and Nano Banana 3?",
-      "answer": "Names for the newer steps of the same Gemini image family this tool runs on: \"Pro\" is the higher-capability variant on [paid plans](/pricing/), \"Nano Banana 3\" the community's name for the latest one. They are better at the same two jobs — text inside images comes out clearer, and edits keep the rest of the photo steadier."
     },
     {
       "question": "Do I need an account to try it?",
