@@ -88,10 +88,6 @@
   ],
   "faq": [
     {
-      "question": "What model does Nano Banana use?",
-      "answer": "Google's Nano Banana image model, part of the Gemini family. Google describes its capabilities — text-to-image generation, mask-based editing, subject consistency and legible text rendering — on the official [Google DeepMind model page](https://deepmind.google/models/gemini/image/). Paid plans on this site use the Nano Banana Pro variant, which supports output up to 4K resolution."
-    },
-    {
       "question": "Do I need an account to try it?",
       "answer": "No. The tool works on this page with no sign-up: your first image generation each day is free and anonymous. Sign in with Google only when you want the 30 free monthly generations instead of one a day. We never ask for payment details before you have seen a real result."
     },
@@ -145,14 +141,6 @@
       {
         "@type": "FAQPage",
         "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What model does Nano Banana use?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Google's Nano Banana image model, part of the Gemini family."
-            }
-          },
           {
             "@type": "Question",
             "name": "Do I need an account to try it?",
