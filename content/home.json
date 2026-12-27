@@ -52,7 +52,7 @@
       "title": "What this tool does"
     },
     {
-      "body": "You can try the full tool before any payment. Here is exactly where the free path ends and what the paid plans add. This page was last updated on 2026-12-09.",
+      "body": "You can try the full tool before any payment. Here is exactly where the free path ends and what the paid plans add.",
       "id": "capabilities",
       "items": [
         {
@@ -75,7 +75,7 @@
       "items": [
         {
           "body": "The editor on this page runs the current Nano Banana model; paid plans run on Nano Banana Pro, one of the published Gemini image models in [Google's Gemini model documentation](https://ai.google.dev/gemini-api/docs/models). See [model updates](/updates/) for version details and the change log.",
-          "title": "Model version and updates"
+          "title": "Which model is running"
         }
       ],
       "title": "Model version and updates"
