@@ -64,7 +64,25 @@
     {
       "id": "how-updates-reach-you",
       "title": "How updates reach you",
-      "body": "Nothing to install, nothing to update, nothing to opt into. The editor runs in your browser and always calls the current model version on our side. When Google releases a new Nano Banana model and we switch the editor to it, the change is live for every visitor on their very next generation — the button, the interface and your credits behave exactly as before. The only trace of an update is that your results look different, usually better, and this page's change log gains a new entry. A Nano Banana new model release never asks anything of you in return: your saved prompts and settings stay as they are, and the improvements simply show up in the next image you would have generated anyway. If you keep this page bookmarked, it is the single place to check what produced your images at any point in time."
+      "body": "Nothing to install, nothing to update, nothing to opt into.",
+      "items": [
+        {
+          "title": "Always the current model",
+          "body": "The editor runs in your browser and always calls the current model version on our side. When Google releases a new Nano Banana model and we switch the editor to it, the change is live for every visitor on their very next generation — the button, the interface and your credits behave exactly as before."
+        },
+        {
+          "title": "The only trace of an update",
+          "body": "The only trace of an update is that your results look different, usually better, and this page's change log gains a new entry."
+        },
+        {
+          "title": "Nothing asked of you",
+          "body": "A Nano Banana new model release never asks anything of you in return: your saved prompts and settings stay as they are, and the improvements simply show up in the next image you would have generated anyway."
+        },
+        {
+          "title": "One place to check",
+          "body": "If you keep this page bookmarked, it is the single place to check what produced your images at any point in time."
+        }
+      ]
     },
     {
       "id": "worked-example",
