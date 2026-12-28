@@ -292,7 +292,7 @@
     "typeScale": 1.4,
     "headingWeight": 700,
     "headingCase": "none",
-    "contentMeasure": 80,
+    "contentMeasure": 68,
     "maxWidth": 1200,
     "colors": {
       "background": "#ffd43b",

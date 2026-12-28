@@ -4,6 +4,7 @@
   "h1": "Nano Banana Cookie Policy",
   "heroText": "Nano Banana keeps cookies to a minimum. The site itself sets only the cookies needed to keep you signed in and to run checkout; nothing is set to track you across other sites.",
   "ctas": [],
+  "updatedAt": "2026-12-09",
   "sections": [
     {
       "id": "site-cookies",
@@ -25,6 +26,7 @@
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Nano Banana Cookie Policy",
+    "dateModified": "2026-12-09",
     "publisher": {
       "@type": "Organization",
       "name": "Nano Banana"
