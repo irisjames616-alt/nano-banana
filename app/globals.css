@@ -582,10 +582,13 @@ textarea.text-input { resize: vertical; min-height: 110px; }
    (one on small screens, same as .nb-cards above). */
 .nb-plans, .nb-packs { grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); }
 .nb-card, .nb-plan {
-  background: var(--surface); border: 1.5px solid var(--line-strong);
   border-radius: var(--radius-lg); padding: var(--space-3);
   display: flex; flex-direction: column; gap: var(--space-2);
 }
+/* Reading cards define their surface by fill (one tone step from the page),
+   not an outline. */
+.nb-card { background: var(--surface); }
+.nb-plan { background: var(--surface); border: 1.5px solid var(--line-strong); }
 .nb-plan.is-featured, .nb-plan[data-featured="true"] { border-width: 3px; background: var(--surface-deep); }
 .nb-plan-head { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
 .nb-plan-tag {
@@ -627,13 +630,33 @@ textarea.text-input { resize: vertical; min-height: 110px; }
 .nb-more-options summary::marker { color: var(--text-muted); }
 .nb-plan-stats { font-size: 0.92rem; margin-top: var(--space-2); }
 
+/* Numbered step list: a non-boxed alternative to the card grid, used where a
+   section reads as a sequence (the home page's "What this tool does"). */
+.nb-steps {
+  list-style: none; counter-reset: nbstep; margin: 0; padding: 0;
+  display: flex; flex-direction: column; gap: var(--space-3);
+  max-width: 68ch;
+}
+.nb-steps li {
+  counter-increment: nbstep;
+  display: grid; grid-template-columns: 2.6rem 1fr; gap: var(--space-2);
+  align-items: start;
+}
+.nb-steps li::before {
+  content: counter(nbstep, decimal-leading-zero);
+  font-family: var(--font-display); font-weight: 800; font-size: 1.4rem;
+  color: var(--text-muted); line-height: 1.2;
+}
+.nb-steps h3 { margin: 0 0 4px; }
+.nb-steps p { margin: 0; }
+
 /* ---- FAQ / docs / contact ---- */
 .nb-faq { max-width: 60ch; display: flex; flex-direction: column; gap: var(--space-2); }
 /* One FAQ look on every page: the card style applies however a page nests its
    Q&A — a wrapper div with plain details (home), details carrying the class
    themselves (doc pages) or the pricing page's nb-faq-item. */
 .nb-faq-item, details.nb-faq, .nb-faq details {
-  background: var(--surface); border: 1.5px solid var(--line-strong);
+  background: var(--surface);
   border-radius: var(--radius-md); padding: 0;
 }
 details.nb-faq:not(:last-child) { margin-bottom: var(--space-2); }
