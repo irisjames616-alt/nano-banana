@@ -79,14 +79,25 @@ export function HomePage({ content, config }: NativeRouteProps) {
               </div>
               <SectionTable table={section.table ?? null} />
               {section.items?.length ? (
-                <div className="nb-cards">
-                  {section.items.map((item) => (
-                    <article key={item.title} className="nb-card">
-                      <h3>{item.title}</h3>
-                      <CopyBody text={item.body} />
-                    </article>
-                  ))}
-                </div>
+                section.id === "capabilities" ? (
+                  <ol className="nb-steps">
+                    {section.items.map((item) => (
+                      <li key={item.title}>
+                        <h3>{item.title}</h3>
+                        <CopyBody text={item.body} />
+                      </li>
+                    ))}
+                  </ol>
+                ) : (
+                  <div className="nb-cards">
+                    {section.items.map((item) => (
+                      <article key={item.title} className="nb-card">
+                        <h3>{item.title}</h3>
+                        <CopyBody text={item.body} />
+                      </article>
+                    ))}
+                  </div>
+                )
               ) : null}
             </section>
             ))}
