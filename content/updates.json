@@ -1,5 +1,5 @@
 {
-  "title": "Nano Banana Model Updates — Current Version & Change Log",
+  "title": "Nano Banana New Model Release & Updates — Current Version & Change Log",
   "description": "Which Nano Banana version the editor runs today, when it went live, what changed in the latest update, and how updates reach you with nothing to reinstall.",
   "h1": "Nano Banana model updates",
   "heroText": "This page answers one question: which Nano Banana model is behind the editor you are using right now. The current version is Nano Banana Pro (gemini-3-pro-image), live here since 20 November 2025. Because the editor is a web tool, every update reaches you automatically — the next image you generate always comes from the current version, with nothing to reinstall or re-download.",
@@ -146,6 +146,14 @@
     {
       "question": "Is the newest version always the one my plan uses?",
       "answer": "Every plan runs the same current model in the same editor. The version behind your results does not depend on what you pay; plans differ in volume, resolution and watermark, which the pricing page lays out."
+    },
+    {
+      "question": "What is the newest Nano Banana model?",
+      "answer": "The newest model behind the editor here is Nano Banana Pro (gemini-3-pro-image), live on this site since 20 November 2025. See [the current version section](#current-version) for the details and how it compares with the original Nano Banana."
+    },
+    {
+      "question": "When does Nano Banana release a new model?",
+      "answer": "No public release date is announced. Google does not publish one, and this site does not guess. This page's [release log](#change-log) is updated whenever the editor's model changes, so check here or follow the /updates feed to see a new model the moment it goes live."
     },
     {
       "question": "How often does this page change?",
