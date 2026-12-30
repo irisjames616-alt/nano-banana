@@ -17,6 +17,11 @@ export function AboutPage({ content, config, route }: NativeRouteProps) {
       <main id="main" className="nb-page">
         <div className="nb-container nb-doc">
           <h1>{content.h1}</h1>
+          {content.updatedAt ? (
+            <p className="nb-updated">
+              Last updated: <time dateTime={content.updatedAt}>{new Date(`${content.updatedAt}T00:00:00`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</time>
+            </p>
+          ) : null}
           <CopyBody text={content.heroText} className="nb-hero-lede" />
           {ctas.length ? (
             <>

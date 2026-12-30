@@ -2,6 +2,7 @@
   "title": "About Nano Banana — What This Site Is",
   "description": "About the Nano Banana site: what this browser-based AI image editor is, who maintains it, how to try it free, and where pricing and plans stand.",
   "h1": "About the Nano Banana Site",
+  "updatedAt": "2026-12-25",
   "heroText": "Nano Banana is an AI image editor powered by the Nano Banana model, running entirely in your browser. Type what you want changed or created, see the result, and download it — you can try your first edits free on the opening screen, with no account required to start.",
   "ctas": [
     {
@@ -54,6 +55,11 @@
       "id": "the-point",
       "title": "What this site is for",
       "body": "A single, transparent tool. One model done well, the effect visible before you sign up, and the cost of every image spelled out before you pay. That is the whole idea — if it matches the image job in front of you, open the editor and try it."
+    },
+    {
+      "id": "in-short",
+      "title": "About the Nano Banana site, in short",
+      "body": "This is an independent site maintained by a small team that publishes one browser-based AI image editor built around the Nano Banana model, keeps a public log of the [latest model version](/updates/), and lays out what the [plans cost](/pricing/) for readers who want more than the free tier. How your images and data are handled is set out in our [privacy policy](/privacy/), and the rules for using the editor are in the [terms of service](/terms/)."
     }
   ],
   "faq": [
