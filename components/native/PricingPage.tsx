@@ -20,7 +20,7 @@ function SectionTable({ table }: { table: TableData }) {
   if (!table) return null;
   return (
     <figure className="nb-table-figure">
-      <div className="nb-table-wrap">
+      <div className="nb-table-wrap" tabIndex={0}>
         <table className="nb-table">
           {table.caption ? <caption className="nb-visually-hidden">{table.caption}</caption> : null}
           <thead>

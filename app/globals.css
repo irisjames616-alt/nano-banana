@@ -649,6 +649,9 @@ textarea.text-input { resize: vertical; min-height: 110px; }
 }
 .nb-steps h3 { margin: 0 0 4px; }
 .nb-steps p { margin: 0; }
+/* ::before is itself a grid item, so the heading takes column 1's place and the
+   paragraph would wrap into the 2.6rem counter track; pin it to column 2. */
+.nb-steps li h3, .nb-steps li p { grid-column: 2; }
 
 /* ---- FAQ / docs / contact ---- */
 .nb-faq { max-width: 60ch; display: flex; flex-direction: column; gap: var(--space-2); }
